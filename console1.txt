@@ -1,0 +1,996 @@
+[SteamNetSockets] Ping measurement completed in 6.3s.  Relays: 24 valid, 0 great, 1 good+, 5 ok+, 15 ignored
+[SteamNetSockets] Ping location: tyo=57+5,hkg=83+8,hkg4=337+33/83+8,seo=87+8/87+5,sgp=312+31/113+8,sto2=133+13,sto=136+13/133+13,maa2=327+32/147+8,waw=160+16/148+13,fra=151+15,iad=/216+5,gru=345+34/352+16
+[SteamNetSockets] SDR RelayNetworkStatus:  avail=OK  config=OK  anyrelay=OK   (OK.  Relays: 24 valid, 0 great, 1 good+, 5 ok+, 15 ignored)
+[WeekendTourney] Auto selecting weekend tourney division 'se_asia' based on ping to best region of 113ms
+[WeekendTourney] Selected division changed to 'se_asia'
+[Console] Deleting lobby data from disk.
+[GCClient] Send msg 7035 (k_EMsgGCAbandonCurrentGame), 8 bytes
+[Localization System] CLocalize::FindSafe failed to localize: invalid index
+[GCClient] Recv msg 25 (k_ESOMsg_CacheUnsubscribed), 21 bytes
+[SOCache] CGCSOCacheUnsubscribedJob(owner=<Lobby:29751949951267651>)
+Telling Steam it is safe to update the app
+[Localization System] CLocalize::FindSafe failed to localize: invalid index
+[Localization System] CLocalize::FindSafe failed to localize: invalid index
+WriteSteamRemoteStorageFileAsync( "cfg/chat.cfg" ) -> at 20.729
+[GCClient] Send msg 7272 (k_EMsgGCLeaveChatChannel), 12 bytes
+CAsyncWriteInProgress::OnComplete( "cfg/chat.cfg" ) -> Success at 20.755
+[GCClient] Recv msg 7010 (k_EMsgGCJoinChatChannelResponse), 80 bytes
+[GCClient] Recv msg 7010 (k_EMsgGCJoinChatChannelResponse), 80 bytes
+[GCClient] Recv msg 7014 (k_EMsgGCOtherLeftChannel), 26 bytes
+[GCClient] Send msg 8673 (k_EMsgClientToGCRequestGuildData), 19 bytes
+[GCClient] Recv msg 8674 (k_EMsgClientToGCRequestGuildDataResponse), 19 bytes
+**** Panel BotScriptDedicatedChoices has fill-parent-flow for width, but isn't in a flowing right layout
+Opened LAN beacon/search socket on port 27005.
+[GCClient] Send msg 7038 (k_EMsgGCPracticeLobbyCreate), 97 bytes
+Job CGCClientJobCreatePracticeLobby@@ has spent >3.000ms without yielding: 9.269ms
+[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 259 bytes
+[SOCache] CGCSOCacheSubscribedJob(owner=<Lobby:29751949953210047>) [in cache]
+[Localization System] CLocalize::FindSafe failed to localize: invalid index
+[Localization System] CLocalize::FindSafe failed to localize: invalid index
+[GCClient] Recv msg 7055 (k_EMsgGCPracticeLobbyResponse), 19 bytes
+[GCClient] Send msg 7009 (k_EMsgGCJoinChatChannel), 35 bytes
+**** Panel LobbyPlayerName has fill-parent-flow for width, but isn't in a flowing right layout
+[GCClient] Recv msg 7010 (k_EMsgGCJoinChatChannelResponse), 75 bytes
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTAPlayerInfoList'!
+[GCClient] Send msg 7041 (k_EMsgGCPracticeLobbyLaunch), 11 bytes
+[InputService] execing lan_server.cfg
+[Console] Loading map "start"
+[HostStateManager] CHostStateMgr::QueueNewRequest( Loading (start), 2 )
+[HostStateManager] HostStateRequest::Start(HSR_GAME):  loop(levelload) id(2) addons() desc(Loading (start))
+[EngineServiceManager] SwitchToLoop levelload requested:  id [2] addons []
+[Client] CL:  IGameSystem::LoopDeactivateAllSystems {
+WriteSteamRemoteStorageFileAsync( "scripts/control_groups.txt" ) -> at 50.753
+WriteSteamRemoteStorageFileAsync( "scripts/item_suggest_preference.txt" ) -> at 50.754
+[Client] CL:  } IGameSystem::LoopDeactivateAllSystems done
+[Client] Disconnecting from server: NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] Closing Steam Net Connection on socket 'client' to loopback:1, handle #1714691232 (2055 NETWORK_DISCONNECT_LOOPDEACTIVATE)
+[NetSteamConn] CloseSteamNetConnection handle #1714691232 (userdata 1)
+[NetSteamConn] Disassociating NetChan server @  (unknown) from Steam Net Connection handle #1714691232 (userdata 1)
+[SteamNetSockets] [#1714691232 pipe 'server'] closed by app, linger requested but not needed (2055) NETWORK_DISCONNECT_LOOPDEACTIVATE
+[SteamNetSockets] [#3891132566 pipe 'gen1e'] closed by peer (2055): NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] Removing Steam Net Connection for loopback:1, handle #1714691232
+[Networking] Closing 'client' poll group
+[Server] SV:  IGameSystem::LoopDeactivateAllSystems {
+[Host] HO:  IGameSystem::LoopDeactivateAllSystems {
+[Host] HO:  } IGameSystem::LoopDeactivateAllSystems done
+[Server] SV:  } IGameSystem::LoopDeactivateAllSystems done
+[Server] SV:  Server shutting down: NETWORK_DISCONNECT_LOOPDEACTIVATE (55)
+[Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+[Server] Disconnect client 'gen1e' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+[SignonState] Client 0 'gen1e' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+[NetSteamConn] Closing Steam Net Connection on socket 'server' to loopback:0, handle #3891132566 (1001 NETWORK_DISCONNECT_SHUTDOWN)
+[NetSteamConn] CloseSteamNetConnection handle #3891132566 (userdata 0)
+[NetSteamConn] Disassociating NetChan gen1e @  (unknown) from Steam Net Connection handle #3891132566 (userdata 0)
+[NetSteamConn] Removing Steam Net Connection for loopback:0, handle #3891132566
+CPlayerVoiceListener::PostSpawnGroupUnload()
+[Networking] Closing 'server' poll group
+[stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 20 tables
+[stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 20 tables
+WriteSteamRemoteStorageFileAsync( "voice_ban.dt" ) -> at 50.817
+CPlayerVoiceListener::GameShutdown()
+ChangeGameUIState: DOTA_GAME_UI_STATE_DASHBOARD -> DOTA_GAME_UI_STATE_LOADING_SCREEN
+[Client] LoadingDisplay changed from NONE to LOADING (map="")
+CAsyncWriteInProgress::OnComplete( "scripts/control_groups.txt" ) -> Success at 50.835
+CAsyncWriteInProgress::OnComplete( "scripts/item_suggest_preference.txt" ) -> Success at 50.835
+CAsyncWriteInProgress::OnComplete( "voice_ban.dt" ) -> Success at 50.835
+[NetSteamConn] Steam Net connection #3891132566 pipe 'gen1e' closed by peer, reason 2055: NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] CloseSteamNetConnection handle #3891132566 (userdata -1)
+[Client] CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons ()
+[EngineServiceManager] SwitchToLoop game requested:  id [2] addons []
+[ResourceSystem] Failed loading resource "panorama/images/players/0_png.vtex_c" (ERROR_FILEOPEN: File not found)
+[Server] SteamGameServer_Init()
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting non standard break pad app id: 373300
+[Server] SteamGameServer_Init() OK, logging on to Steam
+[Networking] CNetworkSystem::InitGameServer: SteamGameServerNetworking() OK
+[SteamNetSockets] src\steamnetworkingsockets\clientlib\steam\csteamnetworkingsockets_steam.cpp(344): Assertion Failed: m_hSteamPipe == 0
+[Server] CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+[Server] SV:  maxplayers set to 64
+[Networking] Created poll group for socket 'server'
+[SteamNetSockets] AuthStatus (invalid):  Waiting  (Waiting for Steam login)
+[Networking] Network socket 'server' opened on port 27015
+Initializing script VM...
+...done
+[Server] SV:  Executing server defaults
+[Server] SV:  Executing listen server config file
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
+[Server] SV:  CGameRulesGameSystem::GameInit installed game rules
+Initscripting Team 2, UGC: 0
+Initscripting Team 3, UGC: 0
+CPlayerVoiceListener::GameInit()
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 2308 bytes
+[Localization System] CLocalize::FindSafe failed to localize: invalid index
+[ResourceSystem] Failed loading resource "materials/models/heroes/statuseffects/electric_detail2_psd_23fa1fb3.vtex_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "materials/particle/particle_ring_blurry_generic_projected.vmat_c" (ERROR_FILEOPEN: File not found)
+[AnimResource]  models/particle/explosion/fx_explosion_capped_sphere.vmdl : Animations loaded but no animation data found
+[AnimResource]  models/props_structures/xp_shrine/xp_shrine_stones.vmdl : Animations loaded but no animation data found
+[Server] SV:  Spawn Server: start
+[Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+[Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+[Client] CL:  CWaitForGameServerStartupPrerequisite done waiting for server
+[Client] CL:  CCreateGameClientJob creating client connection to '127.0.0.1'
+[NetSteamConn] Opened Steam Net Connection on socket 'client' to 127.0.0.1:27015, connection #1098839707 UDP invalid@127.0.0.1:27015
+[Networking] Created poll group for socket 'client'
+[Client] Tick packet desired receive margin now 5.0ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=1, cl_async_usercmd_send=1
+[NetSteamConn] Accepting Steam Net connection #1831436657 UDP steamid:76561198775457195@127.0.0.1:57831
+[SteamNetSockets] [#1098839707 UDP 127.0.0.1:27015] connected
+[Client] Sending connect to 127.0.0.1:27015
+[Server] Sending S2C_CHALLENGE [0 auth 3] to 127.0.0.1:57831
+[Client] Received S2C_CHALLENGE [0 auth 3] from 127.0.0.1:27015
+[Client] Sending C2S_CONNECT [48 protocol 0 auth 3] to 127.0.0.1:27015
+[Server] Receiving C2S_CONNECT [protocol 48 0 auth 3] from 127.0.0.1:57831
+[NetSteamConn] Associating NetChan gen1e @ 127.0.0.1:57831 (127.0.0.1:57831) with Steam Net Connection handle #1831436657 (userdata 0)
+[Server] CServerSideClientBase::Connect( name='gen1e', userid=0, fake=0, connectiontypeflags=3, chan->addr=127.0.0.1:57831 )
+[SignonState] Client 0 'gen1e' signon state SIGNONSTATE_NONE -> SIGNONSTATE_CONNECTED
+[Server] Sending S2C_CONNECTION to 127.0.0.1:57831 [addons:'']
+[Server] Sending S2C_CONNECTION to 127.0.0.1:57831 [addons:'']
+[Client] Received S2C_CONNECTION from 127.0.0.1:27015 [addons:'']
+[NetSteamConn] Associating NetChan server @ 127.0.0.1:27015 (127.0.0.1:27015) with Steam Net Connection handle #1098839707 (userdata 1)
+[Client] CL:  Connected to '127.0.0.1:27015'
+[Server] Sending S2C_CONNECTION to 127.0.0.1:57831 [addons:'']
+ClientPutInServer create new player controller [gen1e]
+[Server] Client 0 'gen1e' setting rate to 80000
+[SignonState] Client 0 'gen1e' signon state SIGNONSTATE_CONNECTED -> SIGNONSTATE_NEW
+[Client] Game: "Dota 2"
+[Client] Map: "start"
+[Client] Players: 1 (0 bots) / 64 humans
+[Client] Build: 10644 (revision 10519826)
+[Client] Server Number: 2
+[SignonState] CL:  CNetworkGameClient::ProcessServerInfo
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_INIT
+[Client] CDOTA_Hud_Main::DeleteGameEndScreen deleted GameEndContainer
+[Client] CL:  CGameRulesGameSystem::GameInit installed game rules
+ReadSteamRemoteStorageFile( bufOut, "voice_ban.dt" ) -> 0.000589 seconds
+Loading Game State Integration: gamestate_integration_Example.cfg
+gamestate_integration_Example.cfg: data for 'auth' v1 cannot be provided.
+[SignonState] Client 0 'gen1e' signon state SIGNONSTATE_NEW -> SIGNONSTATE_PRESPAWN
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_LAST
+[Client] PregameHud - SetPreGameVisible 1
+[ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_killing_spree_png.vtex_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_png.vtex_c" (ERROR_FILEOPEN: File not found)
+[Client] PregameHud - bIsPreloading is now 1
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_INIT
+[Client] CNetworkGameClient::ProcessClassInfo: create on client true
+[Client] CNetworkGameClient::ProcessClassInfo: creating client serializers from local server serializers (crc 0, server api exists)
+[Client] Client missing networkable entity class CPhysMagnet
+[Client] Client missing networkable entity class CSpotlightEnd
+[Client] CNetworkGameClientBase::LinkClasses took 65.751 msec
+[SignonState] Client 0 'gen1e' signon state SIGNONSTATE_PRESPAWN -> SIGNONSTATE_SPAWN
+[Client] CL:  CGameClientConnectPrerequisite connection succeeded
+ChangeGameUIState: DOTA_GAME_UI_STATE_LOADING_SCREEN -> DOTA_GAME_UI_DOTA_INGAME
+[Server] SV:  IGameSystem::LoopActivateAllSystems {
+[Host] HO:  IGameSystem::LoopActivateAllSystems {
+[Host] HO:  } IGameSystem::LoopActivateAllSystems done
+[Server] CDOTA_PlayerResource: Initializing from lobby (main), player SteamID 76561198775457195 gcteam 0 slot 1 preferred PlayerID 0
+[Server] CDOTA_PlayerResource: Adding player SteamID 76561198775457195 to PlayerID 0 FakeClient=0, preferred PlayerID = 0
+[Server] PR:SetPlayerName 0:[U:1:815191467] "gen1e"
+[Server] PlayerID 0 [U:1:815191467] team 2 input slot 0
+[Server] PlayerID 0 [U:1:815191467] assigned to team 2 on slot 0
+[Server] PR:SetPlusSubscriptionStatus 0:[U:1:815191467] IsPlusSubscriber:Yes
+[Server] PR:SetWasMVPLastGame 0:[U:1:815191467] WasMVPLastGame:No
+[Server] PR:SetFavoriteTeamPacked 0:[U:1:815191467] unFavTeamPacked:0
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+Attempted to create IngameEvent for non-existent event 0
+[Server] SV:  } IGameSystem::LoopActivateAllSystems done
+Height map file (maps/start.vhcg) not found, this will make ground height traces more expensive! Recompile the map to generate a height map.
+[Server] SV:  64 player server started
+[Server] CSource2Server::GameServerSteamAPIActivated()
+[Server] CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+[Server] HLTV:maxplayers set to 64
+[Networking] Created poll group for socket 'hltv'
+[Networking] Network socket 'hltv' opened on port 27020
+[HLTV Server] Starting SourceTV server listening on port 0, type non-relay
+ClientPutInServer create new player controller [SourceTV]
+[Client] CL:  IGameSystem::LoopActivateAllSystems {
+ReadSteamRemoteStorageFile( bufOut, "scripts/control_groups.txt" ) -> 0.000162 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/item_suggest_preference.txt" ) -> 0.000078 seconds
+[Client] CL:  } IGameSystem::LoopActivateAllSystems done
+[HostStateManager] Host activate: Loading (start)
+[SignonState] CL:  CNetworkGameClient::OnSwitchLoopModeFinished( game : success )
+[Server] Requesting account 815191467 resources without rank.
+[Server] BatchPlayerResources - Requested for 1 accounts
+[GCClient] Trying to send message type 7450 (Unknown MsgType - Not Found) before GC connection established.  This is guaranteed to fail.
+[Server] BatchPlayerResources - Failed to get accounts
+Job EconItemSearch has spent >3.000ms without yielding: 34.116ms
+[HLTV Server] SourceTV[0] broadcast active.
+[SignonState] Client 0 'gen1e' signon state SIGNONSTATE_SPAWN -> SIGNONSTATE_FULL
+[Server] SV:  Sending full update to client gen1e (reason:  initial update)
+[Client] CNetworkGameClientBase::OnReceivedUncompressedPacket(), received full update
+[Prediction] Resetting prediction state because we received a full update
+[Client] Receiving 0.8K non-incremental update from server
+[Networking] server @ 127.0.0.1:27015:  NetChan Setting Timeout to 30.00 seconds
+[Client] CL:  Signon traffic "server":  incoming 162.896 KB [21 netframes], outgoing 3.482 KB [241 netframes]
+[Prediction] Added prediction for player slot 0 (gen1e)
+[Networking] gen1e @ 127.0.0.1:57831:  NetChan Setting Timeout to 20.00 seconds
+[Server] PR:OnFullyJoinedServer 0:[U:1:815191467]
+[Server] PR:SetLeaverStatus 0:[U:1:815191467] DOTA_LEAVER_NONE
+[Server] PR:SetConnectionState 0:[U:1:815191467] DOTA_CONNECTION_STATE_CONNECTED NETWORK_DISCONNECT_INVALID
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 53.836209ms
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 48.814734ms
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+[Server] SV:  Connection to Steam servers successful.
+[Server] SV:  ServerSteamID=[A:1:1403606036:49091] (90282838190543892).
+[STARTUP] {61.145} logged on to Steam
+[GCClient] Logged on to Steam, set GC connection state to NO_SESSION
+[GCClient] Send msg 4007 (k_EMsgGCServerHello), 22 bytes
+[SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90282838190543892
+[SteamNetSockets] AuthStatus (steamid:90282838190543892):  Attempting  (Requesting cert)
+[GCClient] OnSteamServersConnected()
+[SteamNetSockets] AuthStatus (steamid:90282838190543892):  OK  (OK)
+[SteamNetSockets] Certificate expires in 48h00m at 1773543281 (current time 1773370481), will renew in 46h00m
+[Server] SV:  VAC secure mode disabled.
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+[Server] SV:  "gen1e<0><[U:1:815191467]><>" STEAM USERID validated
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+[GCClient] Recv msg 4010 (k_EMsgGCServerConnectionStatus), 10 bytes
+[GCClient] Attempting to re-establish GC connection.
+[GCClient] Send msg 4007 (k_EMsgGCServerHello), 22 bytes
+[GCClient] Recv msg 4005 (k_EMsgGCServerWelcome), 62 bytes
+[GCClient] Received server welcome from GC.
+[SOCache] CMsgClientWelcome subscribed: 0 up-to-date, 1 out-of-date
+GC Connection established for server version 6723
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 1357731633
+server_private_ip_addr: 3232268822
+server_port: 27015
+server_tv_port: 27020
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.00677565485
+server_tv_broadcast_time: -56.6000023
+server_game_time: 0
+relay_slots_max: 64
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 16927533100984937191
+server_version: 6723
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 6723
+
+---
+[GCClient] Send msg 4508 (k_EMsgGCGameServerInfo), 84 bytes
+Server:  Running [192.168.130.22:27015]
+Client:  Connected [127.0.0.1:27015] [last packet 0.025 sec ago]
+[EngineServiceManager] ----- Status -----
+[EngineServiceManager] @ Current  :  game
+[HLTV Server] --- SourceTV[0] Status ---
+[HLTV Server] Online 00:54, FPS 33.3, Version 10644 (Windows)
+[HLTV Server] Master "SourceTV", delay 120, frames 1 / ticks 1
+[HLTV Server] Game Time 00:09, Mod "dota", Map "start"
+[HLTV Server] Local IP 192.168.130.22:27020, KB/sec In 0.0, Out 0.0
+[HLTV Server] Local Slots 64, Spectators 0, Proxies 0
+[HLTV Server] Total Slots 64, Spectators 0, Proxies 0
+[HLTV Server] # userid name uniqueid connected ping loss state rate adr
+[HLTV Server] #end
+Sending CMsgConnectedPlayers for reason GAME_STATE.  Last send was 109.4s ago, urgency is 0.0s
+connected_players {
+  steam_id: 76561198775457195
+  hero_id: 0
+}
+game_state: DOTA_GAMERULES_STATE_INIT
+first_blood_happened: false
+send_reason: GAME_STATE
+radiant_kills: 0
+dire_kills: 0
+radiant_lead: 0
+building_state: 19138340
+
+[GCClient] Send msg 7034 (k_EMsgGCConnectedPlayers), 38 bytes
+[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 22056 bytes
+[Client] source   : slot 0
+[Client] version  : 48/48 10644 insecure  public
+[Client] steamid  : [A:1:1403606036:49091] (90282838190543892)
+[Client] players  : 1 humans, 1 bots (0 max) (not hibernating) (unreserved)
+[Client] ---------spawngroups----
+[Client] loaded spawngroup(  1)  : SV:  [1: start | main lump | mapload]
+[Client] ---------players--------
+[Client]   id     time ping loss      state   rate name
+[Client]    0    00:56    0    0     active  80000 'gen1e'
+[Client]    1      BOT    0    0     active      0 'SourceTV'
+[Client] Lobby MatchID: 0
+[Client]       ID: 0069b33da85616bf
+[Client]       Type: PRACTICE
+[Client]       State: UI
+[Client]       GameMode: DOTA_GAMEMODE_AP
+[Client] GameState: DOTA_GAMERULES_STATE_INIT Times: Transition=0.00 Current=63.47
+[Client] #end
+[GCClient] Send msg 4511 (k_EMsgGCLANServerAvailable), 17 bytes
+[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 2324 bytes
+[SOCache] CGCSOCacheSubscribedJob(owner=<Lobby:29751949953210047>) [in cache]
+CDOTAGCServerSystem::SOChanged setting match ID to 8726646659
+Received lobby with new match ID.  lobby_id=29751949953210047, match_id=8726646659
+[EngineServiceManager] Tearing off console log, will continue using suffix '.8726646659'
+[Server] PR:PrintRanks 0:[U:1:815191467] 0 (0)
++++ CSODOTALobby.lobby_id: 29751949953210047
++++ CSODOTALobby.all_members[0]: id: 76561198775457195
++++ CSODOTALobby.all_members[0]: team: DOTA_GC_TEAM_GOOD_GUYS
++++ CSODOTALobby.all_members[0]: slot: 1
++++ CSODOTALobby.all_members[0]: leaver_status: DOTA_LEAVER_DISCONNECTED
++++ CSODOTALobby.member_indices[0]: 0
++++ CSODOTALobby.leader_id: 76561198775457195
++++ CSODOTALobby.server_id: 90282838190543892
++++ CSODOTALobby.game_mode: 1
++++ CSODOTALobby.state: SERVERSETUP
++++ CSODOTALobby.lobby_type: PRACTICE
++++ CSODOTALobby.allow_cheats: false
++++ CSODOTALobby.fill_with_bots: false
++++ CSODOTALobby.game_name: "1234"
++++ CSODOTALobby.team_details[0]: team_complete: false
++++ CSODOTALobby.team_details[1]: team_complete: false
++++ CSODOTALobby.server_region: 0
++++ CSODOTALobby.cm_pick: DOTA_CM_RANDOM
++++ CSODOTALobby.match_id: 8726646659
++++ CSODOTALobby.allow_spectating: false
++++ CSODOTALobby.bot_difficulty_radiant: BOT_DIFFICULTY_HARD
++++ CSODOTALobby.leagueid: 0
++++ CSODOTALobby.penalty_level_radiant: 0
++++ CSODOTALobby.penalty_level_dire: 0
++++ CSODOTALobby.series_type: 0
++++ CSODOTALobby.radiant_series_wins: 0
++++ CSODOTALobby.dire_series_wins: 0
++++ CSODOTALobby.allchat: false
++++ CSODOTALobby.dota_tv_delay: LobbyDotaTV_10
++++ CSODOTALobby.lan: true
++++ CSODOTALobby.extra_messages[0]: id: 8821
++++ CSODOTALobby.extra_messages[0]: contents: "\010\000"
++++ CSODOTALobby.visibility: DOTALobbyVisibility_Public
++++ CSODOTALobby.previous_match_override: 0
++++ CSODOTALobby.game_start_time: 1773370530
++++ CSODOTALobby.pause_setting: LobbyDotaPauseSetting_Unlimited
++++ CSODOTALobby.bot_difficulty_dire: BOT_DIFFICULTY_HARD
++++ CSODOTALobby.bot_radiant: 0
++++ CSODOTALobby.bot_dire: 0
++++ CSODOTALobby.selection_priority_rules: k_DOTASelectionPriorityRules_Manual
++++ CSODOTALobby.current_primary_event: EVENT_ID_NONE
++++ CSODOTALobby.current_primary_event_for_display: EVENT_ID_SPRING_2026
++++ CSODOTALobby.league_node_id: 0
++++ CSODOTALobby.league_phase: 0
++++ CSODOTALobby.with_scenario_save: false
++++ CSODOTALobby.lobby_creation_time: 1773370450
++++ CSODOTAStaticLobby.all_members[0]: name: "gen1e"
++++ CSODOTAStaticLobby.is_player_draft: false
++++ CSODOTAServerLobby.all_members[0]: 
++++ CSODOTAServerLobby.extra_startup_messages[0]: id: 8869
++++ CSODOTAServerLobby.extra_startup_messages[0]: contents: "\010\253\253\333\204\003\022\233\006\n\005\010\001\020\277\004\n\005\010\002\020\365\013\n\005\010\003\020\345\010\n\005\010\004\020\361\004\n\005\010\005\020\233\030\n\004\010\006\020d\n\005\010\007\020\270\027\n\005\010\010\020\204\007\n\005\010\t\020\212\005\n\004\010\r\0202\n\005\010\016\020\224\n\n\005\010\017\020\264\020\n\005\010\020\020\361\004\n\004\010\021\0202\n\004\010\022\0202\n\005\010\023\020\254\002\n\005\010\024\020\371\022\n\005\010\025\020\305\033\n\005\010\026\020\323\016\n\005\010\027\020\224\n\n\005\010\031\020\215\004\n\005\010\032\020\241\016\n\005\010\033\020\210\016\n\005\010\034\020\364\003\n\005\010\035\020\310\001\n\005\010\036\020\267\017\n\005\010\037\020\320\017\n\005\010 \020\212\005\n\005\010!\020\364\003\n\005\010#\020\226\001\n\005\010$\020\215\004\n\005\010%\020\356\005\n\005\010&\020\330\004\n\005\010\'\020\315\020\n\005\010(\020\304\023\n\005\010)\020\226\001\n\005\010*\020\325\005\n\005\010+\020\260\026\n\005\010,\020\336\002\n\005\010-\020\320\017\n\005\010.\020\336\002\n\005\010/\020\365\013\n\005\0100\020\260\t\n\005\0101\020\330\004\n\004\0102\0202\n\005\0103\020\310\001\n\005\0105\020\235\007\n\004\0106\020d\n\005\0107\020\345\010\n\005\0108\020\244\r\n\005\0109\020\274\005\n\005\010:\020\212\005\n\005\010;\020\377\020\n\004\010<\020d\n\005\010>\020\330\004\n\005\010?\020\223\033\n\005\010@\020\354\016\n\004\010A\0202\n\005\010D\020\213\r\n\005\010E\020\226\001\n\004\010F\0202\n\005\010G\020\246\004\n\005\010H\020\224\n\n\005\010I\020\336\002\n\005\010K\020\274\005\n\005\010L\020\277\004\n\004\010M\0202\n\004\010N\0202\n\004\010O\020d\n\005\010S\020\307\022\n\005\010T\020\361\004\n\005\010U\020\255\n\n\004\010V\020d\n\005\010W\020\350\007\n\005\010X\020\204\007\n\005\010Z\020\226\001\n\005\010]\020\272\016\n\004\010^\0202\n\005\010_\020\227\t\n\005\010`\020\212\005\n\005\010a\020\370\n\n\005\010b\020\310\001\n\005\010c\020\226\001\n\005\010d\020\204\007\n\005\010e\020\207\006\n\004\010g\020d\n\005\010h\020\216\014\n\005\010i\020\336\002\n\005\010l\020\322\006\n\005\010n\020\345\010\n\005\010o\020\243\005\n\005\010p\020\215\004\n\005\010r\020\361\004\n\005\010w\020\266\007\n\004\010x\020d\n\005\010y\020\232\010\n\004\010{\020d\n\006\010\200\001\020\221\013\n\006\010\201\001\020\322\006\n\006\010\203\001\020\221\013\n\006\010\207\001\020\376\010\n\005\010\210\001\020d\n\006\010\211\001\020\322\006\n\006\010\212\001\020\357\r\n\005\010\233\001\0202\n\005\010\220\003\020\001\n\005\010\221\003\020\001\n\005\010\222\003\020\001\n\005\010\232\003\020\006\n\005\010\344\003\020G\n\006\010\345\003\020\231\001\n\005\010\346\003\0206\n\005\010\347\003\020g\n\005\010\360\003\020\010\n\005\010\361\003\020\030\032\006\010\204\001\020\204\001\032\006\010\351\007\020\352\007\032\006\010\321\017\020\322\017\032\006\010\271\027\020\272\027\032\006\010\241\037\020\242\037\032\006\010\211\'\020\214\'\032\006\010\361.\020\362.\032\006\010\3316\020\3346\032\006\010\301>\020\302>\032\006\010\251F\020\252F\032\006\010\311e\020\312e\032\006\010\261m\020\262m\032\006\010\231u\020\232u\032\006\010\201}\020\202}\032\010\010\351\204\001\020\352\204\001\032\010\010\321\214\001\020\322\214\001\032\010\010\271\224\001\020\272\224\001\032\010\010\241\234\001\020\242\234\001\032\010\010\211\244\001\020\214\244\001\032\010\010\361\253\001\020\362\253\001\032\010\010\331\263\001\020\332\263\001\032\010\010\251\303\001\020\252\303\001\032\010\010\221\313\001\020\222\313\001\032\010\010\371\322\001\020\372\322\001\032\010\010\341\332\001\020\342\332\001\032\010\010\311\342\001\020\312\342\001\032\010\010\261\352\001\020\262\352\001\032\010\010\231\362\001\020\232\362\001\032\010\010\201\372\001\020\202\372\001\032\010\010\351\201\002\020\352\201\002\032\010\010\271\221\002\020\272\221\002\032\010\010\241\231\002\020\242\231\002\032\010\010\211\241\002\020\212\241\002\032\010\010\361\250\002\020\362\250\002\032\010\010\331\260\002\020\332\260\002\032\010\010\301\270\002\020\302\270\002\032\010\010\251\300\002\020\252\300\002\032\010\010\221\310\002\020\222\310\002\032\010\010\371\317\002\020\374\317\002\032\010\010\341\327\002\020\342\327\002\032\010\010\311\337\002\020\312\337\002\032\010\010\261\347\002\020\262\347\002\032\010\010\231\357\002\020\232\357\002\032\010\010\201\367\002\020\202\367\002\032\010\010\351\376\002\020\352\376\002\032\010\010\321\206\003\020\322\206\003\032\010\010\271\216\003\020\272\216\003\032\010\010\211\236\003\020\212\236\003\032\010\010\361\245\003\020\362\245\003\032\010\010\331\255\003\020\332\255\003\032\010\010\301\265\003\020\302\265\003\032\010\010\251\275\003\020\252\275\003\032\010\010\221\305\003\020\222\305\003\032\010\010\371\314\003\020\372\314\003\032\010\010\341\324\003\020\342\324\003\032\010\010\261\344\003\020\262\344\003\032\010\010\231\354\003\020\234\354\003\032\010\010\201\364\003\020\202\364\003\032\010\010\351\373\003\020\352\373\003\032\010\010\241\223\004\020\242\223\004\032\010\010\211\233\004\020\212\233\004\032\010\010\361\242\004\020\362\242\004\032\010\010\331\252\004\020\332\252\004\032\010\010\301\262\004\020\302\262\004\032\010\010\251\272\004\020\252\272\004\032\010\010\371\311\004\020\372\311\004\032\010\010\341\321\004\020\342\321\004\032\010\010\311\331\004\020\312\331\004\032\010\010\261\341\004\020\262\341\004\032\010\010\231\351\004\020\232\351\004\032\010\010\271\210\005\020\272\210\005\032\010\010\241\220\005\020\242\220\005\032\010\010\211\230\005\020\212\230\005\032\010\010\361\237\005\020\362\237\005\032\010\010\331\247\005\020\332\247\005\032\010\010\301\257\005\020\302\257\005\032\010\010\221\277\005\020\222\277\005\032\010\010\311\326\005\020\312\326\005\032\010\010\261\336\005\020\262\336\005\032\010\010\231\346\005\020\232\346\005\032\010\010\201\356\005\020\202\356\005\032\010\010\351\365\005\020\352\365\005\032\010\010\321\375\005\020\322\375\005\032\010\010\271\205\006\020\272\205\006\032\010\010\241\215\006\020\242\215\006\032\010\010\211\225\006\020\212\225\006\032\010\010\331\244\006\020\332\244\006\032\010\010\301\254\006\020\302\254\006\032\010\010\251\264\006\020\252\264\006\032\010\010\341\313\006\020\342\313\006\032\010\010\261\333\006\020\262\333\006\032\010\010\231\343\006\020\232\343\006\032\010\010\201\353\006\020\202\353\006\032\010\010\321\372\006\020\322\372\006\032\010\010\331\241\007\020\332\241\007\032\010\010\301\251\007\020\302\251\007\032\010\010\251\261\007\020\252\261\007\032\010\010\371\300\007\020\372\300\007\032\010\010\201\350\007\020\202\350\007\032\010\010\351\357\007\020\352\357\007\032\010\010\271\377\007\020\272\377\007\032\010\010\331\236\010\020\332\236\010\032\010\010\301\246\010\020\302\246\010\032\010\010\251\256\010\020\252\256\010\032\010\010\221\266\010\020\222\266\010\032\010\010\371\272\t\020\372\272\t"
++++ CSODOTAServerStaticLobby.all_members[0]: steam_id: 76561198775457195
++++ CSODOTAServerStaticLobby.all_members[0]: was_mvp_last_game: false
++++ CSODOTAServerStaticLobby.all_members[0]: is_plus_subscriber: true
++++ CSODOTAServerStaticLobby.all_members[0]: favorite_team_packed: 0
++++ CSODOTAServerStaticLobby.all_members[0]: is_steam_china: false
++++ CSODOTAServerStaticLobby.all_members[0]: disabled_random_hero_bits: 7168
++++ CSODOTAServerStaticLobby.all_members[0]: disabled_random_hero_bits: 538312708
++++ CSODOTAServerStaticLobby.all_members[0]: disabled_random_hero_bits: 436675596
++++ CSODOTAServerStaticLobby.all_members[0]: disabled_random_hero_bits: 1073884224
++++ CSODOTAServerStaticLobby.all_members[0]: disabled_random_hero_bits: 131072
++++ CSODOTAServerStaticLobby.all_members[0]: banned_hero_ids: 0
++++ CSODOTAServerStaticLobby.all_members[0]: banned_hero_ids: 0
++++ CSODOTAServerStaticLobby.all_members[0]: banned_hero_ids: 0
++++ CSODOTAServerStaticLobby.all_members[0]: banned_hero_ids: 0
++++ CSODOTAServerStaticLobby.post_patch_strategy_time_buffer: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[0]: event_id: 19
++++ CSODOTAServerStaticLobby.lobby_event_points[0]: account_points {
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   account_id: 815191467
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   normal_points: 100570
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   premium_points: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   owned: true
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   event_level: 100
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   active_effects_mask: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   tip_amount_index: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   active_event_season_id: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   teleport_fx_level: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   periodic_resources {
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:     periodic_resource_id: 15
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:     remaining: 10
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:     max: 10
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   }
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   periodic_resources {
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:     periodic_resource_id: 28
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:     remaining: 1000
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:     max: 1000
++++ CSODOTAServerStaticLobby.lobby_event_points[0]:   }
++++ CSODOTAServerStaticLobby.lobby_event_points[0]: }
++++ CSODOTAServerStaticLobby.lobby_event_points[1]: event_id: 26
++++ CSODOTAServerStaticLobby.lobby_event_points[1]: account_points {
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   account_id: 815191467
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   normal_points: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   premium_points: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   owned: true
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   event_level: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   active_effects_mask: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   tip_amount_index: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   active_event_season_id: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[1]:   teleport_fx_level: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[1]: }
++++ CSODOTAServerStaticLobby.lobby_event_points[2]: event_id: 39
++++ CSODOTAServerStaticLobby.lobby_event_points[2]: account_points {
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   account_id: 815191467
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   normal_points: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   premium_points: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   owned: true
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   event_level: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   active_effects_mask: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   tip_amount_index: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   active_event_season_id: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[2]:   teleport_fx_level: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[2]: }
++++ CSODOTAServerStaticLobby.lobby_event_points[3]: event_id: 56
++++ CSODOTAServerStaticLobby.lobby_event_points[3]: account_points {
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   account_id: 815191467
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   normal_points: 3950
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   premium_points: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   owned: true
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   event_level: 3
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   active_effects_mask: 9
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   tip_amount_index: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   active_event_season_id: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[3]:   teleport_fx_level: 0
++++ CSODOTAServerStaticLobby.lobby_event_points[3]: }
+[Server] CDOTA_PlayerResource: Initializing from lobby (main), player SteamID 76561198775457195 gcteam 0 slot 1 preferred PlayerID 0
+[Server] ActivateServerFromLobby - IsLan: YES, IsDedicatedServer: NO
+[Server] PR:SetPlayerName 0:[U:1:815191467] "gen1e"
+[Server] PlayerID 0 [U:1:815191467] team 2 input slot 0
+[Server] PlayerID 0 [U:1:815191467] assigned to team 2 on slot 0
+[Server] PR:SetPlusSubscriptionStatus 0:[U:1:815191467] IsPlusSubscriber:Yes
+[Server] PR:SetWasMVPLastGame 0:[U:1:815191467] WasMVPLastGame:No
+[Server] PR:SetFavoriteTeamPacked 0:[U:1:815191467] unFavTeamPacked:0
+SetLiveSpectatorDetails -1 2
+[Server] PR:SetEventInfo for event 19: 0:[U:1:815191467] Level:100 Points:100570, PremiumPoints:0
+[Server] PR:SetEventInfo for event 26: 0:[U:1:815191467] Level:0 Points:0, PremiumPoints:0
+[Server] PR:SetEventInfo for event 39: 0:[U:1:815191467] Level:0 Points:0, PremiumPoints:0
+[Server] PR:SetEventInfo for event 56: 0:[U:1:815191467] Level:3 Points:3950, PremiumPoints:0
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
+[GCClient] Send msg 4506 (k_EMsgGCServerAvailable), 8 bytes
+Server:  Running [192.168.130.22:27015]
+Client:  Connected [127.0.0.1:27015] [last packet 0.017 sec ago]
+[EngineServiceManager] ----- Status -----
+[EngineServiceManager] @ Current  :  game
+[HLTV Server] --- SourceTV[0] Status ---
+[HLTV Server] Online 00:55, FPS 33.3, Version 10644 (Windows)
+[HLTV Server] Master "SourceTV", delay 120, frames 1 / ticks 1
+[HLTV Server] Game Time 00:09, Mod "dota", Map "start"
+[HLTV Server] Local IP 192.168.130.22:27020, KB/sec In 0.0, Out 0.0
+[HLTV Server] Local Slots 64, Spectators 0, Proxies 0
+[HLTV Server] Total Slots 64, Spectators 0, Proxies 0
+[HLTV Server] # userid name uniqueid connected ping loss state rate adr
+[HLTV Server] #end
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 2324 bytes
+[Client] source   : slot 0
+[Client] version  : 48/48 10644 insecure  public
+[Client] steamid  : [A:1:1403606036:49091] (90282838190543892)
+[Client] players  : 1 humans, 1 bots (0 max) (not hibernating) (unreserved)
+[Client] ---------spawngroups----
+[Client] loaded spawngroup(  1)  : SV:  [1: start | main lump | mapload]
+[Client] ---------players--------
+[Client]   id     time ping loss      state   rate name
+[Client]    0    00:57    0    0     active  80000 'gen1e'
+[Client]    1      BOT    0    0     active      0 'SourceTV'
+[Client] Lobby MatchID: 8726646659
+[Client]       ID: 0069b33da85616bf
+[Client]       Type: PRACTICE
+[Client]       State: SERVERSETUP
+[Client]       GameMode: DOTA_GAMEMODE_AP
+[Client] GameState: DOTA_GAMERULES_STATE_INIT Times: Transition=0.00 Current=64.77
+[Client] #end
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 2362 bytes
+--- CSODOTALobby.all_members[0]: leaver_status: DOTA_LEAVER_DISCONNECTED
+--- CSODOTALobby.state: SERVERSETUP
++++ CSODOTALobby.state: RUN
++++ CSODOTALobby.connect: "80.237.87.49:27015 192.168.130.22:27015"
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 2362 bytes
+[Console] Saving lobby data to disk.
+WriteSteamRemoteStorageFileAsync( "scripts/dota_local_disk_lobby_data.txt" ) -> at 111.142
+Telling Steam not to update the app for the next 900 seconds
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD'
+CDOTAGameRules::State_Enter_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 0/1
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 1357731633
+server_private_ip_addr: 3232268822
+server_port: 27015
+server_tv_port: 27020
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.0406595282
+server_tv_broadcast_time: 55.1333351
+server_game_time: -45
+relay_slots_max: 64
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 16927533100984937191
+server_version: 6723
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 6723
+
+---
+Sending CMsgConnectedPlayers for reason GAME_STATE.  Last send was 1.7s ago, urgency is 0.0s
+game_state: DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD
+first_blood_happened: false
+send_reason: GAME_STATE
+radiant_kills: 0
+dire_kills: 0
+radiant_lead: 0
+building_state: 19138340
+
+WriteSteamRemoteStorageFileAsync( "cfg/chat.cfg" ) -> at 111.149
+[GCClient] Send msg 7272 (k_EMsgGCLeaveChatChannel), 12 bytes
+CAsyncWriteInProgress::OnComplete( "scripts/dota_local_disk_lobby_data.txt" ) -> Success at 111.151
+CAsyncWriteInProgress::OnComplete( "cfg/chat.cfg" ) -> Success at 111.151
+[GCClient] Send msg 4508 (k_EMsgGCGameServerInfo), 84 bytes
+[GCClient] Send msg 7034 (k_EMsgGCConnectedPlayers), 25 bytes
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 0/1. m_waitingForPlayersState: 0
+CDOTAGameRules::WaitForPlayersSuccess: Loaded/expected players: 1/1
+S:Gamerules: WAIT_FOR_PLAYERS_TO_LOAD entering substate EWFPS_Success
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD'
+C_DOTAGamerules::State_Enter_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 0/1
+[Client] LoadingDisplay changed from LOADING to WAITING_FOR_PLAYERS (map="start")
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+[GCClient] Recv msg 7014 (k_EMsgGCOtherLeftChannel), 26 bytes
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 2368 bytes
++++ CSODOTALobby.game_state: DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD
++++ CSODOTALobby.first_blood_happened: false
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+CDOTAGameRules::State_Think_WAIT_FOR_PLAYERS_TO_LOAD: Loaded/expected players: 1/1. m_waitingForPlayersState: 1
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP'
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_PLAYER_DRAFT'
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
+SV: Started streaming map dota spawngroup 2
+Muted Players: 
+[GCClient] Send msg 8870 (k_EMsgServerToGCLobbyInitialized), 8 bytes
+Starting replay recording in 10 seconds...
+Sending CMsgConnectedPlayers for reason GAME_STATE.  Last send was 1.0s ago, urgency is 0.0s
+game_state: DOTA_GAMERULES_STATE_HERO_SELECTION
+first_blood_happened: false
+send_reason: GAME_STATE
+radiant_kills: 0
+dire_kills: 0
+radiant_lead: 0
+building_state: 19138340
+
+Creating ingame event for event 0, but no event definition?
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
+[Client] LoadingDisplay changed from WAITING_FOR_PLAYERS to NONE (map="start")
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_HERO_SELECTION
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_HERO_SELECTION
+[SndOperators] Operator Error: Event valve_dota_001.music.ui_hero_select: CSosOperatorConvar
+[SndOperators] Warning: Unable to acquire convar value: dota_music_enable_spectator_mode
+[GCClient] Send msg 7034 (k_EMsgGCConnectedPlayers), 25 bytes
+[Client] PregameHud - bIsPreloading is now 0
+SteamLearn error for project 3 (toobusy: NO), existing error count 0, retrying no sooner than 2.00s
+[SceneSystem] Too many non-culled draws (alloc 0, need 368), resizing!
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 35.647065ms
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 32.220297ms
+[Server] Unable to load grid nav for world "prefabs/promotional_radiant_fountain"
+[Server] Unable to load grid nav for world "prefabs/promotional_dire_fountain"
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 521 bytes
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 521 bytes
+--- CSODOTAServerLobby.extra_startup_messages[0]: id: 8869
+--- CSODOTAServerLobby.extra_startup_messages[0]: contents: "\010\253\253\333\204\003\022\233\006\n\005\010\001\020\277\004\n\005\010\002\020\365\013\n\005\010\003\020\345\010\n\005\010\004\020\361\004\n\005\010\005\020\233\030\n\004\010\006\020d\n\005\010\007\020\270\027\n\005\010\010\020\204\007\n\005\010\t\020\212\005\n\004\010\r\0202\n\005\010\016\020\224\n\n\005\010\017\020\264\020\n\005\010\020\020\361\004\n\004\010\021\0202\n\004\010\022\0202\n\005\010\023\020\254\002\n\005\010\024\020\371\022\n\005\010\025\020\305\033\n\005\010\026\020\323\016\n\005\010\027\020\224\n\n\005\010\031\020\215\004\n\005\010\032\020\241\016\n\005\010\033\020\210\016\n\005\010\034\020\364\003\n\005\010\035\020\310\001\n\005\010\036\020\267\017\n\005\010\037\020\320\017\n\005\010 \020\212\005\n\005\010!\020\364\003\n\005\010#\020\226\001\n\005\010$\020\215\004\n\005\010%\020\356\005\n\005\010&\020\330\004\n\005\010\'\020\315\020\n\005\010(\020\304\023\n\005\010)\020\226\001\n\005\010*\020\325\005\n\005\010+\020\260\026\n\005\010,\020\336\002\n\005\010-\020\320\017\n\005\010.\020\336\002\n\005\010/\020\365\013\n\005\0100\020\260\t\n\005\0101\020\330\004\n\004\0102\0202\n\005\0103\020\310\001\n\005\0105\020\235\007\n\004\0106\020d\n\005\0107\020\345\010\n\005\0108\020\244\r\n\005\0109\020\274\005\n\005\010:\020\212\005\n\005\010;\020\377\020\n\004\010<\020d\n\005\010>\020\330\004\n\005\010?\020\223\033\n\005\010@\020\354\016\n\004\010A\0202\n\005\010D\020\213\r\n\005\010E\020\226\001\n\004\010F\0202\n\005\010G\020\246\004\n\005\010H\020\224\n\n\005\010I\020\336\002\n\005\010K\020\274\005\n\005\010L\020\277\004\n\004\010M\0202\n\004\010N\0202\n\004\010O\020d\n\005\010S\020\307\022\n\005\010T\020\361\004\n\005\010U\020\255\n\n\004\010V\020d\n\005\010W\020\350\007\n\005\010X\020\204\007\n\005\010Z\020\226\001\n\005\010]\020\272\016\n\004\010^\0202\n\005\010_\020\227\t\n\005\010`\020\212\005\n\005\010a\020\370\n\n\005\010b\020\310\001\n\005\010c\020\226\001\n\005\010d\020\204\007\n\005\010e\020\207\006\n\004\010g\020d\n\005\010h\020\216\014\n\005\010i\020\336\002\n\005\010l\020\322\006\n\005\010n\020\345\010\n\005\010o\020\243\005\n\005\010p\020\215\004\n\005\010r\020\361\004\n\005\010w\020\266\007\n\004\010x\020d\n\005\010y\020\232\010\n\004\010{\020d\n\006\010\200\001\020\221\013\n\006\010\201\001\020\322\006\n\006\010\203\001\020\221\013\n\006\010\207\001\020\376\010\n\005\010\210\001\020d\n\006\010\211\001\020\322\006\n\006\010\212\001\020\357\r\n\005\010\233\001\0202\n\005\010\220\003\020\001\n\005\010\221\003\020\001\n\005\010\222\003\020\001\n\005\010\232\003\020\006\n\005\010\344\003\020G\n\006\010\345\003\020\231\001\n\005\010\346\003\0206\n\005\010\347\003\020g\n\005\010\360\003\020\010\n\005\010\361\003\020\030\032\006\010\204\001\020\204\001\032\006\010\351\007\020\352\007\032\006\010\321\017\020\322\017\032\006\010\271\027\020\272\027\032\006\010\241\037\020\242\037\032\006\010\211\'\020\214\'\032\006\010\361.\020\362.\032\006\010\3316\020\3346\032\006\010\301>\020\302>\032\006\010\251F\020\252F\032\006\010\311e\020\312e\032\006\010\261m\020\262m\032\006\010\231u\020\232u\032\006\010\201}\020\202}\032\010\010\351\204\001\020\352\204\001\032\010\010\321\214\001\020\322\214\001\032\010\010\271\224\001\020\272\224\001\032\010\010\241\234\001\020\242\234\001\032\010\010\211\244\001\020\214\244\001\032\010\010\361\253\001\020\362\253\001\032\010\010\331\263\001\020\332\263\001\032\010\010\251\303\001\020\252\303\001\032\010\010\221\313\001\020\222\313\001\032\010\010\371\322\001\020\372\322\001\032\010\010\341\332\001\020\342\332\001\032\010\010\311\342\001\020\312\342\001\032\010\010\261\352\001\020\262\352\001\032\010\010\231\362\001\020\232\362\001\032\010\010\201\372\001\020\202\372\001\032\010\010\351\201\002\020\352\201\002\032\010\010\271\221\002\020\272\221\002\032\010\010\241\231\002\020\242\231\002\032\010\010\211\241\002\020\212\241\002\032\010\010\361\250\002\020\362\250\002\032\010\010\331\260\002\020\332\260\002\032\010\010\301\270\002\020\302\270\002\032\010\010\251\300\002\020\252\300\002\032\010\010\221\310\002\020\222\310\002\032\010\010\371\317\002\020\374\317\002\032\010\010\341\327\002\020\342\327\002\032\010\010\311\337\002\020\312\337\002\032\010\010\261\347\002\020\262\347\002\032\010\010\231\357\002\020\232\357\002\032\010\010\201\367\002\020\202\367\002\032\010\010\351\376\002\020\352\376\002\032\010\010\321\206\003\020\322\206\003\032\010\010\271\216\003\020\272\216\003\032\010\010\211\236\003\020\212\236\003\032\010\010\361\245\003\020\362\245\003\032\010\010\331\255\003\020\332\255\003\032\010\010\301\265\003\020\302\265\003\032\010\010\251\275\003\020\252\275\003\032\010\010\221\305\003\020\222\305\003\032\010\010\371\314\003\020\372\314\003\032\010\010\341\324\003\020\342\324\003\032\010\010\261\344\003\020\262\344\003\032\010\010\231\354\003\020\234\354\003\032\010\010\201\364\003\020\202\364\003\032\010\010\351\373\003\020\352\373\003\032\010\010\241\223\004\020\242\223\004\032\010\010\211\233\004\020\212\233\004\032\010\010\361\242\004\020\362\242\004\032\010\010\331\252\004\020\332\252\004\032\010\010\301\262\004\020\302\262\004\032\010\010\251\272\004\020\252\272\004\032\010\010\371\311\004\020\372\311\004\032\010\010\341\321\004\020\342\321\004\032\010\010\311\331\004\020\312\331\004\032\010\010\261\341\004\020\262\341\004\032\010\010\231\351\004\020\232\351\004\032\010\010\271\210\005\020\272\210\005\032\010\010\241\220\005\020\242\220\005\032\010\010\211\230\005\020\212\230\005\032\010\010\361\237\005\020\362\237\005\032\010\010\331\247\005\020\332\247\005\032\010\010\301\257\005\020\302\257\005\032\010\010\221\277\005\020\222\277\005\032\010\010\311\326\005\020\312\326\005\032\010\010\261\336\005\020\262\336\005\032\010\010\231\346\005\020\232\346\005\032\010\010\201\356\005\020\202\356\005\032\010\010\351\365\005\020\352\365\005\032\010\010\321\375\005\020\322\375\005\032\010\010\271\205\006\020\272\205\006\032\010\010\241\215\006\020\242\215\006\032\010\010\211\225\006\020\212\225\006\032\010\010\331\244\006\020\332\244\006\032\010\010\301\254\006\020\302\254\006\032\010\010\251\264\006\020\252\264\006\032\010\010\341\313\006\020\342\313\006\032\010\010\261\333\006\020\262\333\006\032\010\010\231\343\006\020\232\343\006\032\010\010\201\353\006\020\202\353\006\032\010\010\321\372\006\020\322\372\006\032\010\010\331\241\007\020\332\241\007\032\010\010\301\251\007\020\302\251\007\032\010\010\251\261\007\020\252\261\007\032\010\010\371\300\007\020\372\300\007\032\010\010\201\350\007\020\202\350\007\032\010\010\351\357\007\020\352\357\007\032\010\010\271\377\007\020\272\377\007\032\010\010\331\236\010\020\332\236\010\032\010\010\301\246\010\020\302\246\010\032\010\010\251\256\010\020\252\256\010\032\010\010\221\266\010\020\222\266\010\032\010\010\371\272\t\020\372\272\t"
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 521 bytes
+--- CSODOTALobby.game_state: DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD
++++ CSODOTALobby.game_state: DOTA_GAMERULES_STATE_HERO_SELECTION
+[Client] Unable to load grid nav for world "prefabs/promotional_dire_fountain" (ERROR_FILEOPEN: File not found)
+[Client] Unable to load grid nav for world "prefabs/promotional_radiant_fountain" (ERROR_FILEOPEN: File not found)
+SteamLearn error for project 3 (toobusy: NO), existing error count 1, retrying no sooner than 7.00s
+SteamLearn error for project 3 (toobusy: NO), existing error count 2, retrying no sooner than 12.00s
+[Server] PR:SetPossibleHeroSelection 0:[U:1:815191467] npc_dota_hero_doom_bringer(69)
+[HLTV Server] Recording SourceTV replay to replays/auto-20260313-1157-start-gen1e.dem...
+[HLTV Server] playdemo replays/auto-20260313-1157-start-gen1e.dem
+[Server] PR:SetSelectedHero 0:[U:1:815191467] npc_dota_hero_doom_bringer(69)
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_STRATEGY_TIME'
+Sending CMsgConnectedPlayers for reason GAME_STATE.  Last send was 11.9s ago, urgency is 0.0s
+game_state: DOTA_GAMERULES_STATE_STRATEGY_TIME
+first_blood_happened: false
+send_reason: GAME_STATE
+radiant_kills: 0
+dire_kills: 0
+radiant_lead: 0
+building_state: 19138340
+
+[GCClient] Send msg 8330 (k_EMsgServerToGCRequestPlayerRecentAccomplishments), 25 bytes
+[GCClient] Send msg 7034 (k_EMsgGCConnectedPlayers), 25 bytes
+SteamLearn error for project 54 (toobusy: NO), existing error count 0, retrying no sooner than 2.00s
+SteamLearn error for project 3, but before existing retry delay, ignoring
+CSteamLearnManager::BYieldingGetInferenceMetadata no HMAC secret for project 7, published version 0!
+CDOTA_SuggestionManager_Learn::GetWardPossibleLocations inference metadata result -1
+SteamLearn error for project 7 (toobusy: NO), existing error count 0, retrying no sooner than 2.00s
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_STRATEGY_TIME'
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_STRATEGY_TIME
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_STRATEGY_TIME
+[Server] PR:SetPossibleHeroFacet 0:[U:1:815191467] (npc_dota_hero_doom_bringer:doom_bringer_gluttony)
+SteamLearn error for project 54, but before existing retry delay, ignoring
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 35.156190ms
+SteamLearn error for project 54, but before existing retry delay, ignoring
+[Entity System] Entity hero_camera [point_camera]: unrecognized parent "loadout_camera_model"
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+[GCClient] Send msg 8729 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatch), 204 bytes
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+[GCClient] Recv msg 8730 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatchResponse), 504 bytes
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54 (toobusy: NO), existing error count 1, retrying no sooner than 7.00s
+CSteamLearnManager::BYieldingGetInferenceMetadata no HMAC secret for project 7, published version 0!
+CDOTA_SuggestionManager_Learn::GetWardPossibleLocations inference metadata result -1
+SteamLearn error for project 7 (toobusy: NO), existing error count 1, retrying no sooner than 7.00s
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+[GCClient] Recv msg 8331 (k_EMsgServerToGCRequestPlayerRecentAccomplishmentsResponse), 128 bytes
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 521 bytes
+--- CSODOTALobby.game_state: DOTA_GAMERULES_STATE_HERO_SELECTION
++++ CSODOTALobby.game_state: DOTA_GAMERULES_STATE_STRATEGY_TIME
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 54, but before existing retry delay, ignoring
+[Server] PR:SetSelectedHeroFacet 0:[U:1:815191467] (npc_dota_hero_doom_bringer:doom_bringer_gluttony)
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD'
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
+m_flPreGameStartTime set to 84.20
+m_flStateTransitionTime set to 174.20
+Sending CMsgConnectedPlayers for reason GAME_STATE.  Last send was 6.1s ago, urgency is 0.0s
+game_state: DOTA_GAMERULES_STATE_PRE_GAME
+first_blood_happened: false
+send_reason: GAME_STATE
+radiant_kills: 0
+dire_kills: 0
+radiant_lead: 0
+building_state: 19138340
+
+[Server] Created physics for dota
+[Server] 514:bad_result_position::m_vecOrigin CNetworkOriginCellCoordQuantizedVector m_cellY cell -354 is outside of cell bounds (0->128) @(2560.000000 -107231.250000 0.000000)
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "28818_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+[Entity System] Entity  [info_particle_system]: unrecognized parent "9072_riverflow_model"
+Bot ward spot ward_spot_dire_high_point_top in an invalid location, this may cause bots to get stuck
+[GCClient] Send msg 8744 (k_EMsgServerToGCGetGuildContracts), 17 bytes
+[GCClient] Send msg 7034 (k_EMsgGCConnectedPlayers), 25 bytes
+Height map file (maps/prefabs/promotional_radiant_fountain.vhcg) not found, this will make ground height traces more expensive! Recompile the map to generate a height map.
+Height map file (maps/prefabs/promotional_dire_fountain.vhcg) not found, this will make ground height traces more expensive! Recompile the map to generate a height map.
+SteamLearn error for project 1 (toobusy: NO), existing error count 0, retrying no sooner than 2.00s
+SteamLearn error for project 54, but before existing retry delay, ignoring
+SteamLearn error for project 7, but before existing retry delay, ignoring
+[Client] Created physics for dota
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_PRE_GAME
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_PRE_GAME
+**** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout
+[SceneSystem] Too many non-culled draws (alloc 384, need 547), resizing!
+[GCClient] Recv msg 8745 (k_EMsgServerToGCGetGuildContractsResponse), 17 bytes
+CGameParticleManager::SetParticleControlEnt: Unable to lookup attachment "attach_hitloc" on model "" for entity "npc_dota_hero_doom_bringer"
+[SndOperators] Operator Error: Event valve_dota_001.music.ui_hero_select: CSosOperatorConvar
+[SndOperators] Warning: Unable to acquire convar value: dota_music_enable_spectator_mode
+SteamLearn error for project 2 (toobusy: NO), existing error count 0, retrying no sooner than 2.00s
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 521 bytes
+--- CSODOTALobby.game_state: DOTA_GAMERULES_STATE_STRATEGY_TIME
++++ CSODOTALobby.game_state: DOTA_GAMERULES_STATE_PRE_GAME
+SteamLearn error for project 1 (toobusy: NO), existing error count 1, retrying no sooner than 7.00s
+SteamLearn error for project 2 (toobusy: NO), existing error count 1, retrying no sooner than 7.00s
+SteamLearn error for project 7 (toobusy: NO), existing error count 2, retrying no sooner than 12.00s
+CSteamLearnManager::BYieldingGetInferenceMetadata no HMAC secret for project 7, published version 0!
+CDOTA_SuggestionManager_Learn::GetWardPossibleLocations inference metadata result -1
+SteamLearn error for project 7, but before existing retry delay, ignoring
+[Client] PregameHud - SetPreGameVisible 0
+SteamLearn error for project 1 (toobusy: NO), existing error count 2, retrying no sooner than 12.00s
+SteamLearn error for project 2 (toobusy: NO), existing error count 2, retrying no sooner than 12.00s
+Sending CMsgConnectedPlayers for reason PLAYER_HERO.  Last send was 10.2s ago, urgency is 10.0s
+connected_players {
+  steam_id: 76561198775457195
+  hero_id: 69
+}
+game_state: DOTA_GAMERULES_STATE_PRE_GAME
+first_blood_happened: false
+send_reason: PLAYER_HERO
+radiant_kills: 0
+dire_kills: 0
+radiant_lead: 600
+building_state: 4784201
+
+[GCClient] Send msg 7034 (k_EMsgGCConnectedPlayers), 39 bytes
+[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 523 bytes
++++ CSODOTALobby.all_members[0]: hero_id: 69
+SteamLearn error for project 1, but before existing retry delay, ignoring
+SteamLearn error for project 7 (toobusy: NO), existing error count 3, retrying no sooner than 17.00s
+CSteamLearnManager::BYieldingGetInferenceMetadata no HMAC secret for project 7, published version 0!
+CDOTA_SuggestionManager_Learn::GetWardPossibleLocations inference metadata result -1
+SteamLearn error for project 7, but before existing retry delay, ignoring
+SteamLearn error for project 1 (toobusy: NO), existing error count 3, retrying no sooner than 17.00s
+SteamLearn error for project 2 (toobusy: NO), existing error count 3, retrying no sooner than 17.00s
+SteamLearn error for project 1, but before existing retry delay, ignoring
+SteamLearn error for project 7 (toobusy: NO), existing error count 4, retrying no sooner than 22.00s
+CSteamLearnManager::BYieldingGetInferenceMetadata no HMAC secret for project 7, published version 0!
+CDOTA_SuggestionManager_Learn::GetWardPossibleLocations inference metadata result -1
+SteamLearn error for project 7, but before existing retry delay, ignoring
+SteamLearn error for project 1 (toobusy: NO), existing error count 4, retrying no sooner than 22.00s
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+SteamLearn error for project 2 (toobusy: NO), existing error count 4, retrying no sooner than 22.00s
+SteamLearn error for project 1, but before existing retry delay, ignoring
+SteamLearn error for project 7 (toobusy: NO), existing error count 5, retrying no sooner than 27.00s
+CSteamLearnManager::BYieldingGetInferenceMetadata no HMAC secret for project 7, published version 0!
+CDOTA_SuggestionManager_Learn::GetWardPossibleLocations inference metadata result -1
+SteamLearn error for project 7, but before existing retry delay, ignoring
+SteamLearn error for project 1, but before existing retry delay, ignoring
+SteamLearn error for project 1 (toobusy: NO), existing error count 5, retrying no sooner than 27.00s
+SteamLearn error for project 2 (toobusy: NO), existing error count 5, retrying no sooner than 27.00s
+SteamLearn error for project 1, but before existing retry delay, ignoring
+SteamLearn error for project 7 (toobusy: NO), existing error count 6, retrying no sooner than 32.00s
+CSteamLearnManager::BYieldingGetInferenceMetadata no HMAC secret for project 7, published version 0!
+CDOTA_SuggestionManager_Learn::GetWardPossibleLocations inference metadata result -1
+SteamLearn error for project 7, but before existing retry delay, ignoring

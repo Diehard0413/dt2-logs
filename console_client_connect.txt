@@ -1,0 +1,177 @@
+> connect 192.168.130.15
+[HostStateManager] CHostStateMgr::QueueNewRequest( Remote Connect (192.168.130.15), 2 )
+[HostStateManager] HostStateRequest::Start(HSR_GAME):  loop(remoteconnect) id(2) addons() desc(Remote Connect (192.168.130.15))
+[EngineServiceManager] SwitchToLoop remoteconnect requested:  id [2] addons []
+[Client] CL:  IGameSystem::LoopDeactivateAllSystems {
+WriteSteamRemoteStorageFileAsync( "scripts/control_groups.txt" ) -> at 276.425
+WriteSteamRemoteStorageFileAsync( "scripts/item_suggest_preference.txt" ) -> at 276.425
+[Client] CL:  } IGameSystem::LoopDeactivateAllSystems done
+[Client] Disconnecting from server: NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] Closing Steam Net Connection on socket 'client' to loopback:1, handle #352449032 (2055 NETWORK_DISCONNECT_LOOPDEACTIVATE)
+[NetSteamConn] CloseSteamNetConnection handle #352449032 (userdata 1)
+[NetSteamConn] Disassociating NetChan server @  (unknown) from Steam Net Connection handle #352449032 (userdata 1)
+[SteamNetSockets] [#352449032 pipe 'server'] closed by app, linger requested but not needed (2055) NETWORK_DISCONNECT_LOOPDEACTIVATE
+[SteamNetSockets] [#3430684126 pipe 'brady.hann.ys'] closed by peer (2055): NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] Removing Steam Net Connection for loopback:1, handle #352449032
+[Networking] Closing 'client' poll group
+[Server] SV:  IGameSystem::LoopDeactivateAllSystems {
+[Host] HO:  IGameSystem::LoopDeactivateAllSystems {
+[Host] HO:  } IGameSystem::LoopDeactivateAllSystems done
+[Server] SV:  } IGameSystem::LoopDeactivateAllSystems done
+[Server] SV:  Server shutting down: NETWORK_DISCONNECT_LOOPDEACTIVATE (55)
+[Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+[Server] Disconnect client 'brady.hann.ys' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+[SignonState] Client 0 'brady.hann.ys' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+[NetSteamConn] Closing Steam Net Connection on socket 'server' to loopback:0, handle #3430684126 (1001 NETWORK_DISCONNECT_SHUTDOWN)
+[NetSteamConn] CloseSteamNetConnection handle #3430684126 (userdata 0)
+[NetSteamConn] Disassociating NetChan brady.hann.y @  (unknown) from Steam Net Connection handle #3430684126 (userdata 0)
+[NetSteamConn] Removing Steam Net Connection for loopback:0, handle #3430684126
+CPlayerVoiceListener::PostSpawnGroupUnload()
+[Networking] Closing 'server' poll group
+[stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 20 tables
+[stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 20 tables
+WriteSteamRemoteStorageFileAsync( "voice_ban.dt" ) -> at 276.496
+CPlayerVoiceListener::GameShutdown()
+[SignonState] CL:  CNetworkGameClient::OnSwitchLoopModeFinished( remoteconnect : success )
+[Client] Tick packet desired receive margin now 5.0ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=1, cl_async_usercmd_send=1
+CAsyncWriteInProgress::OnComplete( "scripts/control_groups.txt" ) -> Success at 276.511
+CAsyncWriteInProgress::OnComplete( "scripts/item_suggest_preference.txt" ) -> Success at 276.511
+CAsyncWriteInProgress::OnComplete( "voice_ban.dt" ) -> Success at 276.511
+[NetSteamConn] Steam Net connection #3430684126 pipe 'brady.hann.ys' closed by peer, reason 2055: NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] CloseSteamNetConnection handle #3430684126 (userdata -1)
+[NetSteamConn] Opened Steam Net Connection on socket 'client' to 192.168.130.15:27015, connection #468802101 UDP invalid@192.168.130.15:27015
+[Networking] Created poll group for socket 'client'
+[SteamNetSockets] [#468802101 UDP steamid:90282850509578260@192.168.130.15:27015] connected
+[Client] Sending connect to 192.168.130.15:27015
+[Client] Received S2C_CHALLENGE [0 auth 3] from 192.168.130.15:27015
+[Client] Sending C2S_CONNECT [48 protocol 0 auth 3] to 192.168.130.15:27015
+[Client] Received S2C_CONNECTION from 192.168.130.15:27015 [addons:'']
+[NetSteamConn] Associating NetChan server @ 192.168.130.15:27015 (192.168.130.15:27015) with Steam Net Connection handle #468802101 (userdata 0)
+[Client] CL:  Connected to '192.168.130.15:27015'
+[SignonState] CL:  Suppress INetchannel::Transmit() in loopmode( remoteconnect )
+[Client] CL:  CLoopModeRemoteConnect::OnClientFrameSimulate switching to "levelload" loopmode with addons:  
+[EngineServiceManager] SwitchToLoop levelload requested:  id [2] addons []
+ChangeGameUIState: DOTA_GAME_UI_STATE_DASHBOARD -> DOTA_GAME_UI_STATE_LOADING_SCREEN
+[Client] LoadingDisplay changed from NONE to PRE_LOADING (map="")
+[SignonState] CL:  CNetworkGameClient::OnSwitchLoopModeFinished( levelload : success )
+[SignonState] CL:  Permit INetchannel::Transmit()
+[Client] CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons ()
+[EngineServiceManager] SwitchToLoop game requested:  id [2] addons []
+[ResourceSystem] Failed loading resource "panorama/images/players/0_png.vtex_c" (ERROR_FILEOPEN: File not found)
+[Client] CL:  CNetworkGameClient already exists for connection to '192.168.130.15'
+[Client] CL:  connection to '192.168.130.15' already started
+[Client] Game: "Dota 2"
+[Client] Map: "dota"
+[Client] Players: 2 (0 bots) / 64 humans
+[Client] Build: 10644 (revision 10519826)
+[Client] Server Number: 2
+[SignonState] CL:  CNetworkGameClient::ProcessServerInfo
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
+[Client] LoadingDisplay changed from PRE_LOADING to LOADING (map="dota")
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_INIT
+[Client] CDOTA_Hud_Main::DeleteGameEndScreen deleted GameEndContainer
+[Client] CL:  CGameRulesGameSystem::GameInit installed game rules
+ReadSteamRemoteStorageFile( bufOut, "voice_ban.dt" ) -> 0.000833 seconds
+Loading Game State Integration: gamestate_integration_Example.cfg
+gamestate_integration_Example.cfg: data for 'auth' v1 cannot be provided.
+[Client] CNetworkGameClient::ProcessClassInfo: create on client true
+[Client] CNetworkGameClient::ProcessClassInfo: creating client serializers from local server serializers (crc 0, server api exists)
+[Client] Client missing networkable entity class CPhysMagnet
+[Client] Client missing networkable entity class CSpotlightEnd
+[Client] CNetworkGameClientBase::LinkClasses took 64.145 msec
+[ResourceSystem] Failed loading resource "maps/dota/entities/unnamed_2716_2431_58.vmdl_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "maps/dota/entities/unnamed_2716_4090_49.vmdl_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "maps/dota/entities/unnamed_2716_4090_43.vmdl_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "maps/dota/entities/unnamed_2716_5565.vmdl_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "maps/dota/entities/unnamed_2716_5563.vmdl_c" (ERROR_FILEOPEN: File not found)
+[Client] Unable to load grid nav for world "prefabs/promotional_radiant_fountain" (ERROR_FILEOPEN: File not found)
+[Client] Unable to load grid nav for world "prefabs/promotional_dire_fountain" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "materials/models/heroes/statuseffects/electric_detail2_psd_23fa1fb3.vtex_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "materials/particle/particle_ring_blurry_generic_projected.vmat_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_killing_spree_png.vtex_c" (ERROR_FILEOPEN: File not found)
+[ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_png.vtex_c" (ERROR_FILEOPEN: File not found)
+[AnimResource]  models/particle/explosion/fx_explosion_capped_sphere.vmdl : Animations loaded but no animation data found
+[AnimResource]  models/props_structures/xp_shrine/xp_shrine_stones.vmdl : Animations loaded but no animation data found
+[Client] CL:  CGameClientConnectPrerequisite connection succeeded
+ChangeGameUIState: DOTA_GAME_UI_STATE_LOADING_SCREEN -> DOTA_GAME_UI_DOTA_INGAME
+[Client] CL:  IGameSystem::LoopActivateAllSystems {
+[Host] HO:  IGameSystem::LoopActivateAllSystems {
+[Host] HO:  } IGameSystem::LoopActivateAllSystems done
+ReadSteamRemoteStorageFile( bufOut, "scripts/control_groups.txt" ) -> 0.000351 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/item_suggest_preference.txt" ) -> 0.000155 seconds
+[Client] CL:  } IGameSystem::LoopActivateAllSystems done
+[HostStateManager] Host activate: Remote Connect (192.168.130.15)
+[SignonState] CL:  CNetworkGameClient::OnSwitchLoopModeFinished( game : success )
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 42.135071ms
+[Client] CNetworkGameClientBase::OnReceivedUncompressedPacket(), received full update
+[Prediction] Resetting prediction state because we received a full update
+[Client] Receiving 18.5K non-incremental update from server
+[Client] Created physics for dota
+Height map file (maps/prefabs/promotional_radiant_fountain.vhcg) not found, this will make ground height traces more expensive! Recompile the map to generate a height map.
+Height map file (maps/prefabs/promotional_dire_fountain.vhcg) not found, this will make ground height traces more expensive! Recompile the map to generate a height map.
+[Networking] server @ 192.168.130.15:27015:  NetChan Setting Timeout to 30.00 seconds
+[Client] CL:  Signon traffic "server":  incoming 187.660 KB [12 netframes], outgoing 5.819 KB [472 netframes]
+[Prediction] Added prediction for player slot 1 ()
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
+[Client] LoadingDisplay changed from LOADING to NONE (map="dota")
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_HERO_SELECTION
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_HERO_SELECTION
+[Client] PregameHud - SetPreGameVisible 1
+[SndOperators] Operator Error: Event valve_dota_001.music.ui_hero_select: CSosOperatorConvar
+[SndOperators] Warning: Unable to acquire convar value: dota_music_enable_spectator_mode
+[SceneSystem] Too many non-culled draws (alloc 0, need 399), resizing!
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 50.496525ms
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 31.302656ms
+[GCClient] Send msg 8727 (k_EMsgClientToGCRequestAccountGuildPersonaInfo), 23 bytes
+[GCClient] Send msg 8727 (k_EMsgClientToGCRequestAccountGuildPersonaInfo), 23 bytes
+[GCClient] Recv msg 8728 (k_EMsgClientToGCRequestAccountGuildPersonaInfoResponse), 21 bytes
+[GCClient] Recv msg 8728 (k_EMsgClientToGCRequestAccountGuildPersonaInfoResponse), 21 bytes
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+[GCClient] Send msg 4523 (k_EMsgClientToGCAggregateMetrics), 165 bytes
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_STRATEGY_TIME'
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_STRATEGY_TIME
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_STRATEGY_TIME
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 36.760185ms
+[Entity System] Entity hero_camera [point_camera]: unrecognized parent "loadout_camera_model"
+[GCClient] Send msg 8729 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatch), 226 bytes
+[GCClient] Recv msg 8730 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatchResponse), 532 bytes
+[GCClient] Send msg 8673 (k_EMsgClientToGCRequestGuildData), 19 bytes
+[GCClient] Recv msg 8674 (k_EMsgClientToGCRequestGuildDataResponse), 19 bytes
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_TEAM_SHOWCASE'
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_TEAM_SHOWCASE
+WriteSteamRemoteStorageFileAsync( "cfg/hero_facet_config.cfg" ) -> at 336.438
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_TEAM_SHOWCASE
+[SceneSystem] Too many non-culled draws (alloc 512, need 659), resizing!
+CAsyncWriteInProgress::OnComplete( "cfg/hero_facet_config.cfg" ) -> Success at 336.465
+[SceneSystem] Too many non-culled draws (alloc 768, need 786), resizing!
+[SndOperators] Operator Error: Event valve_dota_001.music.ui_hero_select: CSosOperatorConvar
+[SndOperators] Warning: Unable to acquire convar value: dota_music_enable_spectator_mode
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD'
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
+[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_PRE_GAME
+[Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_PRE_GAME
+**** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout
+[Client] PregameHud - SetPreGameVisible 0
+[Client] portrait_world_unit(hero_1[22157): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22162): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22161): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22160): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22159): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22158): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] portrait_world_unit(hero_1[22157): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22162): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22161): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+[Client] dota_item_wearable([22160): MarkInterpolationLatchFlagsDirty:  C_BaseEntity::IsLatchedPermissible() == false
+**** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'success', which is not found in protobuf message 'CMsgDOTALeagueList'!
+ProtoBufHelper::ParseJSON: Ignoring extra JSON key 'message', which is not found in protobuf message 'CMsgDOTALeagueList'!
+**** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout

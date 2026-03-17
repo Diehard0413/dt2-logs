@@ -1,0 +1,1147 @@
+2026/03/13 18:59:39:509 	***************start DotaPatchLib ver = 251129****************
+2026/03/13 18:59:39:509 	DllNotificationCallback dll loaded: wintrust.dll base: 7ffdd4f90000
+2026/03/13 18:59:39:510 	DllNotificationCallback dll loaded: CRYPT32.dll base: 7ffdd4e20000
+2026/03/13 18:59:39:510 	DllNotificationCallback dll loaded: MSASN1.dll base: 7ffdd4250000
+2026/03/13 18:59:41:913 	DllNotificationCallback dll loaded: WINMM.dll base: 7ffdcccc0000
+2026/03/13 18:59:41:913 	DllNotificationCallback dll loaded: tier0.dll base: 7ffd152c0000
+2026/03/13 18:59:41:914 	DllNotificationCallback dll loaded: bcrypt.dll base: 7ffdd4340000
+2026/03/13 18:59:41:914 	DllNotificationCallback dll loaded: bcryptprimitives.dll base: 7ffdd5000000
+2026/03/13 18:59:41:917 	DllNotificationCallback dll loaded: steam_api64.dll base: 7ffd9a040000
+2026/03/13 18:59:41:917 	DllNotificationCallback dll loaded: IPHLPAPI.DLL base: 7ffdd3530000
+2026/03/13 18:59:41:917 	DllNotificationCallback dll loaded: steamnetworkingsockets.dll base: 7ffd14ea0000
+2026/03/13 18:59:41:917 	DllNotificationCallback dll loaded: engine2.dll base: 7ffcb6a70000
+2026/03/13 18:59:41:919 	DllNotificationCallback dll loaded: dbghelp.dll base: 7fff0000
+2026/03/13 18:59:41:919 	DllNotificationCallback dll loaded: vrfcore.dll base: 7ffd8bb60000
+2026/03/13 18:59:41:920 	DllNotificationCallback dll loaded: vfbasics.dll base: 7ffd8c420000
+2026/03/13 18:59:41:920 	DllNotificationCallback dll loaded: verifier.dll base: 7ffd8bae0000
+2026/03/13 18:59:41:921 	DllNotificationCallback dll loaded: psapi.dll base: 7ffdd61b0000
+2026/03/13 18:59:41:923 	DllNotificationCallback dll loaded: imagehlp.dll base: 7ffdd60f0000
+2026/03/13 18:59:41:923 	DllNotificationCallback dll loaded: VERSION.dll base: 7ffdcb8a0000
+2026/03/13 18:59:41:924 	DllNotificationCallback dll loaded: SETUPAPI.dll base: 7ffdd6630000
+2026/03/13 18:59:41:924 	DllNotificationCallback dll loaded: tier0_s64.dll base: 7ffd96290000
+2026/03/13 18:59:41:924 	DllNotificationCallback dll loaded: vstdlib_s64.dll base: 7ffd9edb0000
+2026/03/13 18:59:41:924 	DllNotificationCallback dll loaded: MSWSOCK.dll base: 7ffdd3f30000
+2026/03/13 18:59:41:924 	DllNotificationCallback dll loaded: Secur32.dll base: 7ffdca890000
+2026/03/13 18:59:41:924 	DllNotificationCallback dll loaded: steamclient64.dll base: 7ffd6b940000
+2026/03/13 18:59:41:930 	DllNotificationCallback dll loaded: shcore.dll base: 7ffdd64d0000
+2026/03/13 18:59:41:931 	DllNotificationCallback dll loaded: CRYPTBASE.DLL base: 7ffdd4120000
+2026/03/13 18:59:41:991 	DllNotificationCallback dll loaded: WININET.dll base: 7ffdb5e90000
+2026/03/13 18:59:41:991 	DllNotificationCallback dll loaded: crashhandler64.dll base: 7ffd9e930000
+2026/03/13 18:59:41:992 	DllNotificationCallback dll loaded: CFGMGR32.dll base: 7ffdd4630000
+2026/03/13 18:59:41:992 	DllNotificationCallback dll loaded: gameoverlayrenderer64.dll base: 7ffd7e5e0000
+2026/03/13 18:59:42:001 	DllNotificationCallback dll loaded: kernel.appcore.dll base: 7ffdd3a90000
+2026/03/13 18:59:42:002 	DllNotificationCallback dll loaded: SDL3.dll base: 7ffd18050000
+2026/03/13 18:59:42:005 	DllNotificationCallback dll loaded: DWMAPI.DLL base: 7ffdd2270000
+2026/03/13 18:59:42:006 	DllNotificationCallback dll loaded: DXGI.DLL base: 7ffdd20b0000
+2026/03/13 18:59:42:006 	DllNotificationCallback dll loaded: dxcore.dll base: 7ffdd2200000
+2026/03/13 18:59:42:007 	DllNotificationCallback dll loaded: resourcepolicyclient.dll base: 7ffdd22a0000
+2026/03/13 18:59:42:009 	DllNotificationCallback dll loaded: ntmarta.dll base: 7ffdd3ab0000
+2026/03/13 18:59:42:009 	DllNotificationCallback dll loaded: directxdatabasehelper.dll base: 7ffdcf500000
+2026/03/13 18:59:42:013 	DllNotificationCallback dll loaded: DEVOBJ.dll base: 7ffdd4680000
+2026/03/13 18:59:42:014 	DllNotificationCallback dll loaded: hid.dll base: 7ffdd3280000
+2026/03/13 18:59:42:022 	DllNotificationCallback dll loaded: filesystem_stdio.dll base: 7ffd71e50000
+2026/03/13 18:59:42:076 	DllNotificationCallback dll loaded: inputsystem.dll base: 7ffd8ae60000
+2026/03/13 18:59:42:077 	DllNotificationCallback dll loaded: imemanager.dll base: 7ffd95df0000
+2026/03/13 18:59:42:078 	DllNotificationCallback dll loaded: KBDUS.DLL base: 7ffd995b0000
+2026/03/13 18:59:42:080 	DllNotificationCallback dll loaded: hid.dll base: 7ffdd3280000
+2026/03/13 18:59:42:081 	DllNotificationCallback dll loaded: XInput1_4.dll base: 7ffdb07a0000
+2026/03/13 18:59:42:082 	DllNotificationCallback dll loaded: CoreMessaging.dll base: 7ffdd16a0000
+2026/03/13 18:59:42:083 	DllNotificationCallback dll loaded: inputhost.dll base: 7ffdaad30000
+2026/03/13 18:59:42:083 	DllNotificationCallback dll loaded: clbcatq.dll base: 7ffdd5e80000
+2026/03/13 18:59:42:083 	DllNotificationCallback dll loaded: dinput8.dll base: 7ffd8ba90000
+2026/03/13 18:59:42:102 	DllNotificationCallback dll loaded: localize.dll base: 7ffd8ae00000
+2026/03/13 18:59:42:105 	DllNotificationCallback dll loaded: amd_ags_x64.dll base: 7ffdb0240000
+2026/03/13 18:59:42:105 	DllNotificationCallback dll loaded: d3d11.dll base: 7ffdce430000
+2026/03/13 18:59:42:105 	DllNotificationCallback dll loaded: d3d9.dll base: 7ffd730f0000
+2026/03/13 18:59:42:105 	DllNotificationCallback dll loaded: D3DCOMPILER_47.dll base: 7ffcb6640000
+2026/03/13 18:59:42:105 	DllNotificationCallback dll loaded: rendersystemdx11.dll base: 7ffcb7b60000
+2026/03/13 18:59:42:107 	DllNotificationCallback dll loaded: resourcesystem.dll base: 7ffd89e10000
+2026/03/13 18:59:42:108 	DllNotificationCallback dll loaded: schemasystem.dll base: 7ffd7e560000
+2026/03/13 18:59:42:110 	DllNotificationCallback dll loaded: cryptnet.dll base: 7ffdcbbc0000
+2026/03/13 18:59:42:112 	DllNotificationCallback dll loaded: wldp.dll base: 7ffdd41b0000
+2026/03/13 18:59:42:112 	DllNotificationCallback dll loaded: drvstore.dll base: 7ffdcb740000
+2026/03/13 18:59:42:113 	DllNotificationCallback dll loaded: nvapi64.dll base: 7ffdc8020000
+2026/03/13 18:59:42:398 	DllNotificationCallback dll loaded: nvldumdx.dll base: 7ffdcb8b0000
+2026/03/13 18:59:42:413 	DllNotificationCallback dll loaded: CRYPTSP.dll base: 7ffdd4200000
+2026/03/13 18:59:42:414 	DllNotificationCallback dll loaded: rsaenh.dll base: 7ffdd39f0000
+2026/03/13 18:59:42:417 	DllNotificationCallback dll loaded: nvgpucomp64.dll base: 7ffdbfaf0000
+2026/03/13 18:59:42:420 	DllNotificationCallback dll loaded: NvMessageBus.dll base: 7ffdc7cb0000
+2026/03/13 18:59:42:430 	DllNotificationCallback dll loaded: POWRPROF.dll base: 7ffdd3290000
+2026/03/13 18:59:42:430 	DllNotificationCallback dll loaded: NvMemMapStoragex.dll base: 7ffdc9ba0000
+2026/03/13 18:59:42:431 	DllNotificationCallback dll loaded: UMPDC.dll base: 7ffdd3380000
+2026/03/13 18:59:42:439 	DllNotificationCallback dll loaded: nvd3dumx.dll base: 7ffd0ffc0000
+2026/03/13 18:59:42:445 	DllNotificationCallback dll loaded: resourcepolicyclient.dll base: 7ffdd22a0000
+2026/03/13 18:59:42:451 	DllNotificationCallback dll loaded: nvldumdx.dll base: 7ffdcb8b0000
+2026/03/13 18:59:42:468 	DllNotificationCallback dll loaded: nvgpucomp64.dll base: 7ffdbfaf0000
+2026/03/13 18:59:42:471 	DllNotificationCallback dll loaded: NvMessageBus.dll base: 7ffdc7cb0000
+2026/03/13 18:59:42:474 	DllNotificationCallback dll loaded: POWRPROF.dll base: 7ffdd3290000
+2026/03/13 18:59:42:474 	DllNotificationCallback dll loaded: NvMemMapStoragex.dll base: 7ffdc9ba0000
+2026/03/13 18:59:42:474 	DllNotificationCallback dll loaded: UMPDC.dll base: 7ffdd3380000
+2026/03/13 18:59:42:490 	DllNotificationCallback dll loaded: nvwgf2umx.dll base: 7ffdba2f0000
+2026/03/13 18:59:42:499 	DllNotificationCallback dll loaded: wintypes.dll base: 7ffdd28a0000
+2026/03/13 18:59:42:499 	DllNotificationCallback dll loaded: windows.storage.dll base: 7ffdd2a10000
+2026/03/13 18:59:42:499 	DllNotificationCallback dll loaded: nvspcap64.dll base: 7ffd61150000
+2026/03/13 18:59:42:501 	DllNotificationCallback dll loaded: profapi.dll base: 7ffdd48a0000
+2026/03/13 18:59:42:581 	DllNotificationCallback dll loaded: nvppex.dll base: 7ffd60f90000
+2026/03/13 18:59:42:633 	DllNotificationCallback dll loaded: nvldumdx.dll base: 7ffdcb8b0000
+2026/03/13 18:59:42:650 	DllNotificationCallback dll loaded: nvgpucomp64.dll base: 7ffdbfaf0000
+2026/03/13 18:59:42:654 	DllNotificationCallback dll loaded: NvMessageBus.dll base: 7ffdc7cb0000
+2026/03/13 18:59:42:656 	DllNotificationCallback dll loaded: POWRPROF.dll base: 7ffdd3290000
+2026/03/13 18:59:42:656 	DllNotificationCallback dll loaded: NvMemMapStoragex.dll base: 7ffdc9ba0000
+2026/03/13 18:59:42:657 	DllNotificationCallback dll loaded: UMPDC.dll base: 7ffdd3380000
+2026/03/13 18:59:42:673 	DllNotificationCallback dll loaded: nvwgf2umx.dll base: 7ffdba2f0000
+2026/03/13 18:59:42:731 	DllNotificationCallback dll loaded: mscms.dll base: 7ffdcbd40000
+2026/03/13 18:59:42:732 	DllNotificationCallback dll loaded: icm32.dll base: 7ffdcbb10000
+2026/03/13 18:59:42:734 	DllNotificationCallback dll loaded: textinputframework.dll base: 7ffdcb4a0000
+2026/03/13 18:59:42:736 	DllNotificationCallback dll loaded: dataexchange.dll base: 7ffd977e0000
+2026/03/13 18:59:42:736 	Dota2 window found.
+2026/03/13 18:59:42:736 	DllNotificationCallback dll loaded: twinapi.appcore.dll base: 7ffdcc8a0000
+2026/03/13 18:59:42:736 	Dota2 window found.
+2026/03/13 18:59:42:752 	DllNotificationCallback dll loaded: CoreUIComponents.dll base: 7ffdceb60000
+2026/03/13 18:59:42:752 	Dota2 window found.
+2026/03/13 18:59:42:755 	DllNotificationCallback dll loaded: dcomp.dll base: 7ffdceed0000
+2026/03/13 18:59:42:755 	Dota2 window found.
+2026/03/13 18:59:42:758 	DllNotificationCallback dll loaded: materialsystem2.dll base: 7ffd75cf0000
+2026/03/13 18:59:42:758 	Dota2 window found.
+2026/03/13 18:59:42:766 	DllNotificationCallback dll loaded: MMDevApi.dll base: 7ffdc4ee0000
+2026/03/13 18:59:42:766 	Dota2 window found.
+2026/03/13 18:59:42:767 	DllNotificationCallback dll loaded: AUDIOSES.DLL base: 7ffdbf910000
+2026/03/13 18:59:42:767 	Dota2 window found.
+2026/03/13 18:59:42:769 	DllNotificationCallback dll loaded: Windows.UI.dll base: 7ffdaf4d0000
+2026/03/13 18:59:42:769 	Dota2 window found.
+2026/03/13 18:59:42:806 	DllNotificationCallback dll loaded: meshsystem.dll base: 7ffce1860000
+2026/03/13 18:59:42:806 	Dota2 window found.
+2026/03/13 18:59:42:807 	DllNotificationCallback dll loaded: worldrenderer.dll base: 7ffcba7f0000
+2026/03/13 18:59:42:807 	Dota2 window found.
+2026/03/13 18:59:42:809 	DllNotificationCallback dll loaded: pulse_system.dll base: 7ffcb5050000
+2026/03/13 18:59:42:809 	Dota2 window found.
+2026/03/13 18:59:42:810 	DllNotificationCallback dll loaded: vscript.dll base: 7ffcc7910000
+2026/03/13 18:59:42:810 	Dota2 window found.
+2026/03/13 18:59:42:811 	DllNotificationCallback dll loaded: networksystem.dll base: 7ffcb4d90000
+2026/03/13 18:59:42:811 	Dota2 window found.
+2026/03/13 18:59:42:814 	DllNotificationCallback dll loaded: animationsystem.dll base: 7ffcb4230000
+2026/03/13 18:59:42:814 	Dota2 window found.
+2026/03/13 18:59:42:817 	DllNotificationCallback dll loaded: vphysics2.dll base: 7ffcb26a0000
+2026/03/13 18:59:42:817 	Dota2 window found.
+2026/03/13 18:59:42:819 	DllNotificationCallback dll loaded: soundsystem.dll base: 7ffcb2040000
+2026/03/13 18:59:42:819 	Dota2 window found.
+2026/03/13 18:59:42:822 	DllNotificationCallback dll loaded: phonon.dll base: 7ffcadb00000
+2026/03/13 18:59:42:822 	Dota2 window found.
+2026/03/13 18:59:42:822 	DllNotificationCallback dll loaded: steamaudio.dll base: 7ffcb1db0000
+2026/03/13 18:59:42:822 	Dota2 window found.
+2026/03/13 18:59:42:825 	DllNotificationCallback dll loaded: scenesystem.dll base: 7ffcb1490000
+2026/03/13 18:59:42:826 	Dota2 window found.
+2026/03/13 18:59:42:828 	DllNotificationCallback dll loaded: particles.dll base: 7ffcad340000
+2026/03/13 18:59:42:828 	Dota2 window found.
+2026/03/13 18:59:43:556 	DllNotificationCallback dll loaded: server.dll base: 7ffca76f0000
+2026/03/13 18:59:43:556 	Dota2 window found.
+2026/03/13 18:59:43:603 	DllNotificationCallback dll loaded: v8_libbase.dll base: 7ffcb0da0000
+2026/03/13 18:59:43:603 	Dota2 window found.
+2026/03/13 18:59:43:603 	DllNotificationCallback dll loaded: v8_icuuc.dll base: 7ffc9f2a0000
+2026/03/13 18:59:43:603 	Dota2 window found.
+2026/03/13 18:59:43:603 	DllNotificationCallback dll loaded: v8_icui18n.dll base: 7ffc9f570000
+2026/03/13 18:59:43:603 	Dota2 window found.
+2026/03/13 18:59:43:603 	DllNotificationCallback dll loaded: v8_zlib.dll base: 7ffd3aa80000
+2026/03/13 18:59:43:603 	Dota2 window found.
+2026/03/13 18:59:43:603 	DllNotificationCallback dll loaded: v8.dll base: 7ffc99c60000
+2026/03/13 18:59:43:603 	Dota2 window found.
+2026/03/13 18:59:43:603 	DllNotificationCallback dll loaded: libavutil-56.dll base: 7ffc9f940000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:604 	DllNotificationCallback dll loaded: libavcodec-58.dll base: 7ffc9fd40000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:604 	DllNotificationCallback dll loaded: libavformat-58.dll base: 7ffcb4060000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:604 	DllNotificationCallback dll loaded: libavresample-4.dll base: 7ffd6f820000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:604 	DllNotificationCallback dll loaded: libswscale-5.dll base: 7ffcb0f40000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:604 	DllNotificationCallback dll loaded: WSOCK32.dll base: 7ffdd0d00000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:604 	DllNotificationCallback dll loaded: video64.dll base: 7ffca0520000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:604 	DllNotificationCallback dll loaded: client.dll base: 7ffca0ac0000
+2026/03/13 18:59:43:604 	Dota2 window found.
+2026/03/13 18:59:43:630 
+start PatchGCFuncTableThread...
+2026/03/13 18:59:45:549 	PatchGCClassVftable2 step2
+2026/03/13 18:59:45:549 	PatchGCClassVftable2 step3
+2026/03/13 18:59:46:943 	IsMessageAvailable:
+2026/03/13 18:59:46:943 	IsMessageAvailable: ret = 1 MsgSize = 12
+2026/03/13 18:59:46:943 	RetrieveMessage:
+2026/03/13 18:59:46:943 	RetrieveMessage: dwRet = 0 MsgType = 4009 MsgSize = 12
+2026/03/13 18:59:46:943 	Raw Message
+A90F00800000000008031068
+2026/03/13 18:59:46:943 	IsMessageAvailable:
+2026/03/13 18:59:46:943 	IsMessageAvailable: ret = 1 MsgSize = 542
+2026/03/13 18:59:46:943 	RetrieveMessage:
+2026/03/13 18:59:46:944 	RetrieveMessage: dwRet = 0 MsgType = 4004 MsgSize = 542
+2026/03/13 18:59:46:947 
+version: 6723
+game_data: "(\277\244\340\206\0078\000h\261\256\265\207\005\210\001\000\220\001\003\260\001\t\322\0012\010\237\024\022-\n\r\010\200\204\310\315\006\020\376\312\230\216\202\001\n\r\010\200\262\250\315\006\020\316\224\317\202\202\001\n\r\010\200\215\257\314\006\020\260\230\220\335\200\001\322\001G\010\330>\022B\010\337\345\307\201\006\010\202\267\231\271\007\010\270\231\342\312\n\010\373\220\351\334\013\010\311\256\211\240\t\010\356\263\342\327\r\010\201\374\344\236\n\010\223\245\276\311\013\010\247\203\307\332\014\010\221\316\251\244\n\020\243\315\342\310\n\322\001\007\010\213?\022\002\010k\322\001}\010\251:\022x\n\026\010\002\020\240\304\326\315\006\030\244\313\326\315\006 \240\271\373\315\006(C\n\026\010\003\020\260\377\324\315\006\030\264\206\325\315\006 \260\364\371\315\006(C\n\026\010\004\020\300\233\325\315\006\030\304\242\325\315\006 \300\220\372\315\006(C\n\026\010\006\020\220\211\330\315\006\030\224\220\330\315\006 \220\376\374\315\006(C\n\026\010\007\020\360\320\327\315\006\030\364\327\327\315\006 \360\305\374\315\006(C\322\001\007\010\203?\022\002\010\001\330\001\325\210\261\362\201\001\340\001\000\360\001\373\026\222\002\201\001\010\247\024\022|\n/1Oc\225\001\257\001\307\001\371\001\253\002\217\003\363\003\327\004\273\005\237\006\203\007\347\007\313\010\257\t\223\n\333\013\325\r\317\017\311\021\213\025\253\033\347 \022I\010\003\022E\330\035\324/\260;\210Y\330h\340v\234\225\001\364\262\001\244\356\001\324\251\002\350\345\002\374\241\003\274\340\003\210\233\004\324\325\004\240\220\005\340\316\005\254\211\006\304\376\006\360\226\010\250\253\t\340\277\n\244\315\014\340\255\020\350\313\023\230\0028"
+uptodate_subscribed_caches {
+  version: 29751950130021447
+  owner_soid {
+    type: 1
+    id: 76561198766632369
+  }
+  service_list: 1
+  sync_version: 29751950133849297
+}
+location {
+  latitude: 48.4808311
+  longitude: 135.092773
+  country: "RU"
+}
+gc_socache_file_version: 9
+txn_country_code: "US"
+has_accepted_china_ssa: false
+is_banned_steam_china: false
+additional_welcome_msgs {
+  msg_type: 4519
+  contents: "\n\005\010\250#\022\000"
+}
+
+2026/03/13 18:59:46:947 	Raw Message
+A40F00800000000008C33412C10328BF
+A4E08607380068B1AEB5870588010090
+0103B00109D20132089F14122D0A0D08
+8084C8CD0610FECA988E82010A0D0880
+B2A8CD0610CE94CF8282010A0D08808D
+AFCC0610B09890DD8001D2014708D83E
+124208DFE5C781060882B799B90708B8
+99E2CA0A08FB90E9DC0B08C9AE89A009
+08EEB3E2D70D0881FCE49E0A0893A5BE
+C90B08A783C7DA0C0891CEA9A40A10A3
+CDE2C80AD20107088B3F1202086BD201
+7D08A93A12780A16080210A0C4D6CD06
+18A4CBD6CD0620A0B9FBCD0628430A16
+080310B0FFD4CD0618B486D5CD0620B0
+F4F9CD0628430A16080410C09BD5CD06
+18C4A2D5CD0620C090FACD0628430A16
+0806109089D8CD06189490D8CD062090
+FEFCCD0628430A16080710F0D0D7CD06
+18F4D7D7CD0620F0C5FCCD062843D201
+0708833F12020801D801D588B1F28101
+E00100F001FB169202810108A714127C
+0A2F314F639501AF01C701F901AB028F
+03F303D704BB059F068307E707CB08AF
+09930ADB0BD50DCF0FC9118B15AB1BE7
+20124908031245D81DD42FB03B8859D8
+68E0769C9501F4B201A4EE01D4A902E8
+E502FCA103BCE003889B04D4D504A090
+05E0CE05AC8906C4FE06F09608A8AB09
+E0BF0AA4CD0CE0AD10E8CB1398023822
+22114704E0B23DB369001A0C080110B1
+DBC0809380808801280131D16C1AB33D
+B369002A0E0D5FEC414215C01707431A
+02525548095202555380010088010092
+010C08A72312070A0508A8231200
+2026/03/13 18:59:46:956 	Send: unMsgType = 2536 length = 12
+2026/03/13 18:59:46:963 
+version: 0
+currency: 3
+
+2026/03/13 18:59:46:963 	Raw Message
+E80900800000000008001003
+2026/03/13 18:59:46:963 	Send: unMsgType = 2617 length = 8
+2026/03/13 18:59:46:963 	Raw Message
+390A008000000000
+2026/03/13 18:59:46:963 	IsMessageAvailable:
+2026/03/13 18:59:46:963 	IsMessageAvailable: ret = 1 MsgSize = 44
+2026/03/13 18:59:46:963 	RetrieveMessage:
+2026/03/13 18:59:46:963 	RetrieveMessage: dwRet = 0 MsgType = 29 MsgSize = 44
+2026/03/13 18:59:46:963 
+version: 390039920485047540
+owner_soid {
+  type: 1
+  id: 76561198766632369
+}
+service_id: 1
+service_list: 0
+sync_version: 29751950133849297
+
+2026/03/13 18:59:46:963 	Raw Message
+1D0000800000000009F49CBBBC3DB369
+05120C080110B1DBC080938080880118
+01200029D16C1AB33DB36900
+2026/03/13 18:59:46:964 	IsMessageAvailable:
+2026/03/13 18:59:46:964 	IsMessageAvailable: ret = 1 MsgSize = 50
+2026/03/13 18:59:46:964 	RetrieveMessage:
+2026/03/13 18:59:46:964 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 50
+2026/03/13 18:59:46:982 
+total_points: 600
+total_premium_points: 0
+event_id: 19
+points: 600
+premium_points: 0
+completed_actions {
+  action_id: 40000
+}
+completed_actions {
+  action_id: 40001
+}
+completed_actions {
+  action_id: 41000
+}
+account_id: 806366641
+owned: false
+audit_action: 35
+10: 0
+
+2026/03/13 18:59:46:982 	Raw Message
+DC1C00800000000008D8041000181320
+D8042800320408C0B802320408C1B802
+320408A8C00238B1DBC0800340004823
+5000
+2026/03/13 18:59:46:982 	IsMessageAvailable:
+2026/03/13 18:59:46:982 	IsMessageAvailable: ret = 1 MsgSize = 30
+2026/03/13 18:59:46:982 	RetrieveMessage:
+2026/03/13 18:59:46:982 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 30
+2026/03/13 18:59:46:982 
+total_points: 0
+total_premium_points: 0
+event_id: 26
+points: 0
+premium_points: 0
+account_id: 806366641
+owned: true
+audit_action: 35
+10: 0
+
+2026/03/13 18:59:46:982 	Raw Message
+DC1C00800000000008001000181A2000
+280038B1DBC08003400148235000
+2026/03/13 18:59:46:982 	IsMessageAvailable:
+2026/03/13 18:59:46:982 	IsMessageAvailable: ret = 1 MsgSize = 30
+2026/03/13 18:59:46:982 	RetrieveMessage:
+2026/03/13 18:59:46:982 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 30
+2026/03/13 18:59:46:982 
+total_points: 0
+total_premium_points: 0
+event_id: 39
+points: 0
+premium_points: 0
+account_id: 806366641
+owned: true
+audit_action: 35
+10: 0
+
+2026/03/13 18:59:46:982 	Raw Message
+DC1C0080000000000800100018272000
+280038B1DBC08003400148235000
+2026/03/13 18:59:46:982 	IsMessageAvailable:
+2026/03/13 18:59:46:982 	IsMessageAvailable: ret = 1 MsgSize = 37
+2026/03/13 18:59:46:982 	RetrieveMessage:
+2026/03/13 18:59:46:982 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 37
+2026/03/13 18:59:46:982 
+total_points: 1000
+total_premium_points: 0
+event_id: 53
+points: 1000
+premium_points: 0
+completed_actions {
+  action_id: 1001
+}
+account_id: 806366641
+owned: true
+audit_action: 35
+10: 0
+
+2026/03/13 18:59:46:982 	Raw Message
+DC1C00800000000008E8071000183520
+E8072800320308E90738B1DBC0800340
+0148235000
+2026/03/13 18:59:46:982 	IsMessageAvailable:
+2026/03/13 18:59:46:982 	IsMessageAvailable: ret = 1 MsgSize = 37
+2026/03/13 18:59:46:982 	RetrieveMessage:
+2026/03/13 18:59:46:982 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 37
+2026/03/13 18:59:46:982 
+total_points: 1000
+total_premium_points: 0
+event_id: 55
+points: 1000
+premium_points: 0
+completed_actions {
+  action_id: 1001
+}
+account_id: 806366641
+owned: true
+audit_action: 35
+10: 0
+
+2026/03/13 18:59:46:982 	Raw Message
+DC1C00800000000008E8071000183720
+E8072800320308E90738B1DBC0800340
+0148235000
+2026/03/13 18:59:46:982 	IsMessageAvailable:
+2026/03/13 18:59:46:982 	IsMessageAvailable: ret = 1 MsgSize = 37
+2026/03/13 18:59:46:982 	RetrieveMessage:
+2026/03/13 18:59:46:982 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 37
+2026/03/13 18:59:46:983 
+total_points: 1000
+total_premium_points: 0
+event_id: 56
+points: 1000
+premium_points: 0
+completed_actions {
+  action_id: 1001
+}
+account_id: 806366641
+owned: true
+audit_action: 35
+10: 0
+
+2026/03/13 18:59:46:983 	Raw Message
+DC1C00800000000008E8071000183820
+E8072800320308E90738B1DBC0800340
+0148235000
+2026/03/13 18:59:46:983 	IsMessageAvailable:
+2026/03/13 18:59:46:983 	IsMessageAvailable: ret = 1 MsgSize = 10
+2026/03/13 18:59:46:983 	RetrieveMessage:
+2026/03/13 18:59:46:983 	RetrieveMessage: dwRet = 0 MsgType = 8678 MsgSize = 10
+2026/03/13 18:59:46:986 
+guild_memberships {
+}
+
+2026/03/13 18:59:46:986 	Raw Message
+E6210080000000000A00
+2026/03/13 18:59:46:986 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:987 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:987 	IsMessageAvailable:
+2026/03/13 18:59:46:988 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:46:988 	Send: unMsgType = 7197 length = 8
+2026/03/13 18:59:46:988 	Raw Message
+1D1C008000000000
+2026/03/13 18:59:46:997 	Send: unMsgType = 8879 length = 19
+2026/03/13 18:59:46:997 	Raw Message
+AF220080090000005102000000000000
+000806
+2026/03/13 18:59:46:997 	Send: unMsgType = 8673 length = 19
+2026/03/13 18:59:46:997 
+guild_id: 0
+10: 0x0000000000000003
+
+2026/03/13 18:59:46:997 	Raw Message
+E1210080090000005103000000000000
+000800
+2026/03/13 18:59:46:997 	Send: unMsgType = 8137 length = 17
+2026/03/13 18:59:46:997 	Raw Message
+C91F0080090000005104000000000000
+00
+2026/03/13 18:59:46:997 	Send: unMsgType = 8879 length = 19
+2026/03/13 18:59:46:997 	Raw Message
+AF220080090000005107000000000000
+000865
+2026/03/13 18:59:46:997 	Send: unMsgType = 7387 length = 25
+2026/03/13 18:59:46:997 	Raw Message
+DB1C0080090000005108000000000000
+00082010B1DBC08003
+2026/03/13 18:59:46:997 	Send: unMsgType = 8676 length = 17
+2026/03/13 18:59:46:997 	Raw Message
+E4210080090000005109000000000000
+00
+2026/03/13 18:59:48:277 	IsMessageAvailable:
+2026/03/13 18:59:48:277 	IsMessageAvailable: ret = 1 MsgSize = 17
+2026/03/13 18:59:48:277 	RetrieveMessage:
+2026/03/13 18:59:48:277 	RetrieveMessage: dwRet = 0 MsgType = 8136 MsgSize = 17
+2026/03/13 18:59:48:277 	Raw Message
+C81F0080090000005904000000000000
+00
+2026/03/13 18:59:48:277 	IsMessageAvailable:
+2026/03/13 18:59:48:277 	IsMessageAvailable: ret = 1 MsgSize = 19
+2026/03/13 18:59:48:277 	RetrieveMessage:
+2026/03/13 18:59:48:277 	RetrieveMessage: dwRet = 0 MsgType = 2618 MsgSize = 19
+2026/03/13 18:59:48:277 	Raw Message
+3A0A00800900000059FFFFFFFFFFFFFF
+FF0801
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 1 MsgSize = 17
+2026/03/13 18:59:48:278 	RetrieveMessage:
+2026/03/13 18:59:48:278 	RetrieveMessage: dwRet = 0 MsgType = 8880 MsgSize = 17
+2026/03/13 18:59:48:278 	Raw Message
+B0220080090000005902000000000000
+00
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 1 MsgSize = 19
+2026/03/13 18:59:48:278 	RetrieveMessage:
+2026/03/13 18:59:48:278 	RetrieveMessage: dwRet = 0 MsgType = 8674 MsgSize = 19
+2026/03/13 18:59:48:278 
+result: k_eInvalidGuild
+11: 0x0000000000000003
+
+2026/03/13 18:59:48:278 	Raw Message
+E2210080090000005903000000000000
+000805
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 1 MsgSize = 29
+2026/03/13 18:59:48:278 	RetrieveMessage:
+2026/03/13 18:59:48:278 	RetrieveMessage: dwRet = 0 MsgType = 8880 MsgSize = 29
+2026/03/13 18:59:48:278 	Raw Message
+B0220080090000005907000000000000
+00080010904E18904E20002800
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 1 MsgSize = 21
+2026/03/13 18:59:48:278 	RetrieveMessage:
+2026/03/13 18:59:48:278 	RetrieveMessage: dwRet = 0 MsgType = 8677 MsgSize = 21
+2026/03/13 18:59:48:278 	Raw Message
+E5210080090000005909000000000000
+0008011200
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 1 MsgSize = 37
+2026/03/13 18:59:48:278 	RetrieveMessage:
+2026/03/13 18:59:48:278 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 37
+2026/03/13 18:59:48:278 
+total_points: 0
+total_premium_points: 0
+event_id: 32
+points: 0
+premium_points: 0
+account_id: 806366641
+owned: false
+11: 0x0000000000000008
+10: 0
+
+2026/03/13 18:59:48:278 	Raw Message
+DC1C0080090000005908000000000000
+000800100018202000280038B1DBC080
+0340005000
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 1 MsgSize = 16
+2026/03/13 18:59:48:278 	RetrieveMessage:
+2026/03/13 18:59:48:278 	RetrieveMessage: dwRet = 0 MsgType = 2538 MsgSize = 16
+2026/03/13 18:59:48:278 
+version: 0
+expiration_time: 4294967295
+
+2026/03/13 18:59:48:278 	Raw Message
+EA09008000000000080010FFFFFFFF0F
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:278 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:278 	IsMessageAvailable:
+2026/03/13 18:59:48:279 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:279 	IsMessageAvailable:
+2026/03/13 18:59:48:279 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:279 	IsMessageAvailable:
+2026/03/13 18:59:48:279 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:308 	Send: unMsgType = 8853 length = 17
+2026/03/13 18:59:48:308 	Raw Message
+9522008009000000510C000000000000
+00
+2026/03/13 18:59:48:308 	Send: unMsgType = 9023 length = 17
+2026/03/13 18:59:48:308 	Raw Message
+3F23008009000000510D000000000000
+00
+2026/03/13 18:59:48:308 	Send: unMsgType = 7387 length = 25
+2026/03/13 18:59:48:308 	Raw Message
+DB1C008009000000510F000000000000
+00083810B1DBC08003
+2026/03/13 18:59:48:309 	Send: unMsgType = 8078 length = 17
+2026/03/13 18:59:48:309 
+10: 0x0000000000000010
+
+2026/03/13 18:59:48:309 	Raw Message
+8E1F0080090000005110000000000000
+00
+2026/03/13 18:59:48:309 	Send: unMsgType = 8793 length = 17
+2026/03/13 18:59:48:309 	Raw Message
+5922008009000000511C000000000000
+00
+2026/03/13 18:59:48:309 	Send: unMsgType = 7427 length = 17
+2026/03/13 18:59:48:309 
+10: 0x000000000000001d
+
+2026/03/13 18:59:48:309 	Raw Message
+031D008009000000511D000000000000
+00
+2026/03/13 18:59:48:621 	IsMessageAvailable:
+2026/03/13 18:59:48:621 	IsMessageAvailable: ret = 1 MsgSize = 327
+2026/03/13 18:59:48:621 	RetrieveMessage:
+2026/03/13 18:59:48:621 	RetrieveMessage: dwRet = 0 MsgType = 7198 MsgSize = 327
+2026/03/13 18:59:48:627 
+legacy_searching_players_by_group_source2: 360
+legacy_searching_players_by_group_source2: 380
+legacy_searching_players_by_group_source2: 2518
+legacy_searching_players_by_group_source2: 2103
+legacy_searching_players_by_group_source2: 0
+legacy_searching_players_by_group_source2: 163
+legacy_searching_players_by_group_source2: 147
+legacy_searching_players_by_group_source2: 4183
+legacy_searching_players_by_group_source2: 2261
+legacy_searching_players_by_group_source2: 228
+legacy_searching_players_by_group_source2: 47
+legacy_searching_players_by_group_source2: 644
+legacy_searching_players_by_group_source2: 267
+legacy_searching_players_by_group_source2: 86
+legacy_searching_players_by_group_source2: 132
+legacy_searching_players_by_group_source2: 267
+legacy_searching_players_by_group_source2: 98
+legacy_searching_players_by_group_source2: 314
+legacy_searching_players_by_group_source2: 549
+legacy_searching_players_by_group_source2: 740
+legacy_searching_players_by_group_source2: 728
+legacy_searching_players_by_group_source2: 0
+legacy_searching_players_by_group_source2: 0
+legacy_searching_players_by_group_source2: 0
+legacy_searching_players_by_group_source2: 0
+legacy_searching_players_by_group_source2: 304
+match_groups {
+  players_searching: 360
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 380
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 2518
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 2103
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 84
+}
+match_groups {
+}
+match_groups {
+  players_searching: 163
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 147
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 4183
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 29
+}
+match_groups {
+  players_searching: 2261
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 228
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 47
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 644
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 4
+}
+match_groups {
+  players_searching: 267
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 86
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 6
+}
+match_groups {
+  players_searching: 132
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 267
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 98
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 116
+}
+match_groups {
+  players_searching: 314
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 8
+}
+match_groups {
+  players_searching: 549
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 0
+}
+match_groups {
+  players_searching: 740
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 67
+}
+match_groups {
+  players_searching: 728
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 10
+}
+match_groups {
+  players_searching: 0
+  auto_region_select_ping_penalty: -1
+  status: k_EMatchGroupServerStatus_Offline
+  auto_region_select_ping_penalty_custom: -1
+}
+match_groups {
+}
+match_groups {
+}
+match_groups {
+}
+match_groups {
+  players_searching: 304
+  auto_region_select_ping_penalty: 0
+  status: k_EMatchGroupServerStatus_OK
+  auto_region_select_ping_penalty_custom: 8
+}
+
+2026/03/13 18:59:48:627 	Raw Message
+1E1C00800000000038E80238FC0238D6
+1338B710380038A30138930138D72038
+D51138E401382F388405388B02385638
+8401388B02386238BA0238A50438E405
+38D805380038003800380038B0024209
+08E802100018002000420908FC021000
+18002000420908D61310001800200042
+0A08B7101000180020A8014200420908
+A3011000180020004209089301100018
+002000420908D72010001800203A4209
+08D511100018002000420908E4011000
+180020004208082F1000180020004209
+0884051000180020084209088B021000
+180020004208085610001800200C4209
+0884011000180020004209088B021000
+18002000420908621000180020E80142
+0908BA02100018002010420908A50410
+0018002000420A08E405100018002086
+01420908D80510001800201442080800
+100118022001420042004200420908B0
+02100018002010
+2026/03/13 18:59:48:628 	IsMessageAvailable:
+2026/03/13 18:59:48:628 	IsMessageAvailable: ret = 1 MsgSize = 19
+2026/03/13 18:59:48:628 	RetrieveMessage:
+2026/03/13 18:59:48:628 	RetrieveMessage: dwRet = 0 MsgType = 8794 MsgSize = 19
+2026/03/13 18:59:48:628 	Raw Message
+5A22008009000000591C000000000000
+000801
+2026/03/13 18:59:48:628 	IsMessageAvailable:
+2026/03/13 18:59:48:628 	IsMessageAvailable: ret = 1 MsgSize = 21
+2026/03/13 18:59:48:628 	RetrieveMessage:
+2026/03/13 18:59:48:630 	RetrieveMessage: dwRet = 0 MsgType = 8854 MsgSize = 21
+2026/03/13 18:59:48:630 	Raw Message
+9622008009000000590C000000000000
+0008011200
+2026/03/13 18:59:48:630 	IsMessageAvailable:
+2026/03/13 18:59:48:630 	IsMessageAvailable: ret = 1 MsgSize = 23
+2026/03/13 18:59:48:630 	RetrieveMessage:
+2026/03/13 18:59:48:630 	RetrieveMessage: dwRet = 0 MsgType = 9024 MsgSize = 23
+2026/03/13 18:59:48:630 	Raw Message
+4023008009000000590D000000000000
+00080112021800
+2026/03/13 18:59:48:630 	IsMessageAvailable:
+2026/03/13 18:59:48:630 	IsMessageAvailable: ret = 1 MsgSize = 44
+2026/03/13 18:59:48:630 	RetrieveMessage:
+2026/03/13 18:59:48:630 	RetrieveMessage: dwRet = 0 MsgType = 7388 MsgSize = 44
+2026/03/13 18:59:48:630 
+total_points: 1000
+total_premium_points: 0
+event_id: 56
+points: 1000
+premium_points: 0
+completed_actions {
+  action_id: 1001
+}
+account_id: 806366641
+owned: true
+11: 0x000000000000000f
+10: 0
+
+2026/03/13 18:59:48:630 	Raw Message
+DC1C008009000000590F000000000000
+0008E8071000183820E8072800320308
+E90738B1DBC0800340015000
+2026/03/13 18:59:48:630 	IsMessageAvailable:
+2026/03/13 18:59:48:630 	IsMessageAvailable: ret = 1 MsgSize = 19
+2026/03/13 18:59:48:630 	RetrieveMessage:
+2026/03/13 18:59:48:630 	RetrieveMessage: dwRet = 0 MsgType = 8079 MsgSize = 19
+2026/03/13 18:59:48:630 
+success: true
+11: 0x0000000000000010
+
+2026/03/13 18:59:48:630 	Raw Message
+8F1F0080090000005910000000000000
+000801
+2026/03/13 18:59:48:630 	IsMessageAvailable:
+2026/03/13 18:59:48:630 	IsMessageAvailable: ret = 1 MsgSize = 21
+2026/03/13 18:59:48:630 	RetrieveMessage:
+2026/03/13 18:59:48:630 	RetrieveMessage: dwRet = 0 MsgType = 7428 MsgSize = 21
+2026/03/13 18:59:48:630 
+11: 0x000000000000001d
+1 {
+  1: 0
+}
+
+2026/03/13 18:59:48:630 	Raw Message
+041D008009000000591D000000000000
+000A020800
+2026/03/13 18:59:48:630 	IsMessageAvailable:
+2026/03/13 18:59:48:630 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:630 	IsMessageAvailable:
+2026/03/13 18:59:48:631 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:631 	IsMessageAvailable:
+2026/03/13 18:59:48:631 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:631 	IsMessageAvailable:
+2026/03/13 18:59:48:631 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:631 	IsMessageAvailable:
+2026/03/13 18:59:48:631 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:631 	IsMessageAvailable:
+2026/03/13 18:59:48:631 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:631 	IsMessageAvailable:
+2026/03/13 18:59:48:631 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:647 	Send: unMsgType = 7503 length = 17
+2026/03/13 18:59:48:647 
+10: 0x0000000000000020
+
+2026/03/13 18:59:48:647 	Raw Message
+4F1D0080090000005120000000000000
+00
+2026/03/13 18:59:48:647 	Send: unMsgType = 7534 length = 23
+2026/03/13 18:59:48:647 
+account_id: 806366641
+10: 0x0000000000000021
+
+2026/03/13 18:59:48:647 	Raw Message
+6E1D0080090000005121000000000000
+0008B1DBC08003
+2026/03/13 18:59:48:699 	Send: unMsgType = 8886 length = 25
+2026/03/13 18:59:48:699 	Raw Message
+B6220080090000005126000000000000
+0008B1DBC080031002
+2026/03/13 18:59:48:699 	Send: unMsgType = 8729 length = 29
+2026/03/13 18:59:48:699 
+account_ids: 806366641
+account_ids: 817898136
+10: 0x0000000000000027
+
+2026/03/13 18:59:48:699 	Raw Message
+19220080090000005127000000000000
+0008B1DBC080030898C5808603
+2026/03/13 18:59:48:699 	Send: unMsgType = 8800 length = 17
+2026/03/13 18:59:48:699 	Raw Message
+60220080090000005129000000000000
+00
+2026/03/13 18:59:48:987 	IsMessageAvailable:
+2026/03/13 18:59:48:987 	IsMessageAvailable: ret = 1 MsgSize = 37
+2026/03/13 18:59:48:987 	RetrieveMessage:
+2026/03/13 18:59:48:987 	RetrieveMessage: dwRet = 0 MsgType = 7535 MsgSize = 37
+2026/03/13 18:59:48:987 	Raw Message
+6F1D0080090000005921000000000000
+0008B1DBC080034000500058006000C0
+0100C80100
+2026/03/13 18:59:48:987 	IsMessageAvailable:
+2026/03/13 18:59:48:987 	IsMessageAvailable: ret = 1 MsgSize = 187
+2026/03/13 18:59:48:987 	RetrieveMessage:
+2026/03/13 18:59:48:987 	RetrieveMessage: dwRet = 0 MsgType = 8887 MsgSize = 187
+2026/03/13 18:59:48:987 	Raw Message
+B7220080090000005926000000000000
+00080112A5010A330801122108F1FFFF
+FFFFFFFFFFFF0110F5FFFFFFFFFFFFFF
+FF0118E80720880328CB0230001A0A22
+080A0210061000280220000A1E080212
+0E080810AD011888092064283230001A
+087A060A020800100320000A1E080312
+0E087E10AD011888092064283230001A
+087A060A020800100420000A1F080412
+0F08F30110AD01188809206428323000
+1A087A060A020800100820001A0D1A09
+A206060A00180020002000
+2026/03/13 18:59:48:987 	IsMessageAvailable:
+2026/03/13 18:59:48:987 	IsMessageAvailable: ret = 1 MsgSize = 23
+2026/03/13 18:59:48:987 	RetrieveMessage:
+2026/03/13 18:59:48:987 	RetrieveMessage: dwRet = 0 MsgType = 8801 MsgSize = 23
+2026/03/13 18:59:48:987 	Raw Message
+61220080090000005929000000000000
+00080112020809
+2026/03/13 18:59:48:987 	IsMessageAvailable:
+2026/03/13 18:59:48:987 	IsMessageAvailable: ret = 1 MsgSize = 25
+2026/03/13 18:59:48:988 	RetrieveMessage:
+2026/03/13 18:59:48:988 	RetrieveMessage: dwRet = 0 MsgType = 7504 MsgSize = 25
+2026/03/13 18:59:48:988 
+emoticon_access {
+  account_id: 806366641
+}
+11: 0x0000000000000020
+
+2026/03/13 18:59:48:988 	Raw Message
+501D0080090000005920000000000000
+000A0608B1DBC08003
+2026/03/13 18:59:48:988 	IsMessageAvailable:
+2026/03/13 18:59:48:988 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:988 	IsMessageAvailable:
+2026/03/13 18:59:48:988 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:988 	IsMessageAvailable:
+2026/03/13 18:59:48:988 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:48:988 	IsMessageAvailable:
+2026/03/13 18:59:48:988 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:49:114 	IsMessageAvailable:
+2026/03/13 18:59:49:114 	IsMessageAvailable: ret = 1 MsgSize = 23
+2026/03/13 18:59:49:114 	RetrieveMessage:
+2026/03/13 18:59:49:114 	RetrieveMessage: dwRet = 0 MsgType = 8730 MsgSize = 23
+2026/03/13 18:59:49:114 	Raw Message
+1A220080090000005927000000000000
+00080112001200
+2026/03/13 18:59:49:114 	IsMessageAvailable:
+2026/03/13 18:59:49:115 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:49:693 	Send: unMsgType = 8063 length = 19
+2026/03/13 18:59:49:694 
+match_ids: 0
+10: 0x0000000000000022
+
+2026/03/13 18:59:49:694 	Raw Message
+7F1F0080090000005122000000000000
+000800
+2026/03/13 18:59:50:024 	IsMessageAvailable:
+2026/03/13 18:59:50:024 	IsMessageAvailable: ret = 1 MsgSize = 19
+2026/03/13 18:59:50:024 	RetrieveMessage:
+2026/03/13 18:59:50:024 	RetrieveMessage: dwRet = 0 MsgType = 8064 MsgSize = 19
+2026/03/13 18:59:50:034 
+last_match: true
+11: 0x0000000000000022
+
+2026/03/13 18:59:50:034 	Raw Message
+801F0080090000005922000000000000
+001001
+2026/03/13 18:59:50:034 	IsMessageAvailable:
+2026/03/13 18:59:50:034 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 18:59:50:178 	Send: unMsgType = 8034 length = 17
+2026/03/13 18:59:50:178 
+10: 0x000000000000002b
+
+2026/03/13 18:59:50:178 	Raw Message
+621F008009000000512B000000000000
+00
+2026/03/13 18:59:50:524 	IsMessageAvailable:
+2026/03/13 18:59:50:524 	IsMessageAvailable: ret = 1 MsgSize = 63
+2026/03/13 18:59:50:524 	RetrieveMessage:
+2026/03/13 18:59:50:524 	RetrieveMessage: dwRet = 0 MsgType = 8035 MsgSize = 63
+2026/03/13 18:59:50:524 	Raw Message
+631F008009000000592B000000000000
+0008B1DBC080031A061A04080310001A
+061A04080410001A061A04080510001A
+061A04080610001A061A0408081000
+2026/03/13 18:59:50:524 	IsMessageAvailable:
+2026/03/13 18:59:50:524 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 19:00:37:249 	Send: unMsgType = 8727 length = 23
+2026/03/13 19:00:37:249 
+account_id: 815191467
+10: 0x0000000000000031
+
+2026/03/13 19:00:37:249 	Raw Message
+17220080090000005131000000000000
+0008ABABDB8403
+2026/03/13 19:00:37:603 	IsMessageAvailable:
+2026/03/13 19:00:37:604 	IsMessageAvailable: ret = 1 MsgSize = 21
+2026/03/13 19:00:37:604 	RetrieveMessage:
+2026/03/13 19:00:37:604 	RetrieveMessage: dwRet = 0 MsgType = 8728 MsgSize = 21
+2026/03/13 19:00:37:604 
+result: k_eSuccess
+persona_info {
+}
+11: 0x0000000000000031
+
+2026/03/13 19:00:37:604 	Raw Message
+18220080090000005931000000000000
+0008011200
+2026/03/13 19:00:37:604 	IsMessageAvailable:
+2026/03/13 19:00:37:604 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 19:01:03:660 	Send: unMsgType = 8729 length = 211
+2026/03/13 19:01:03:660 
+account_ids: 37082864
+account_ids: 0
+account_ids: 103812784
+account_ids: 345832821
+account_ids: 361606936
+account_ids: 162850309
+account_ids: 90458459
+account_ids: 153111229
+account_ids: 100323036
+account_ids: 151889962
+account_ids: 111483484
+account_ids: 135510639
+account_ids: 37595253
+account_ids: 365723315
+account_ids: 118819141
+account_ids: 43175948
+account_ids: 906565428
+account_ids: 135132016
+account_ids: 228154710
+account_ids: 87362859
+account_ids: 75058637
+account_ids: 366873788
+account_ids: 340825469
+account_ids: 195318402
+account_ids: 158762979
+account_ids: 131356895
+account_ids: 880495063
+account_ids: 75201561
+account_ids: 56808449
+account_ids: 93665660
+account_ids: 157275727
+account_ids: 171233422
+account_ids: 24608451
+account_ids: 168474359
+account_ids: 175273752
+account_ids: 31176521
+account_ids: 136628311
+account_ids: 111534760
+10: 0x0000000000000037
+
+2026/03/13 19:01:03:660 	Raw Message
+19220080090000005137000000000000
+0008F0ADD711080008B09DC03108F5FA
+F3A4010898DEB6AC010885CCD34D08DB
+92912B08BD95814908DC9DEB2F08AAD0
+B64808DCB4943508EFF4CE4008F5D0F6
+1108B3FDB1AE0108C592D438088CA0CB
+1408B4AEA4B00308F0E6B74008D6BAE5
+6C08AB9AD42908CD9BE52308BC99F8AE
+0108FDAAC2A2010882A5915D08E38FDA
+4B08DFB1D13E08D793EDA3030899F8ED
+230881A88B1B08FCF2D42C08CFACFF4A
+088EA1D35108C3FDDD0B08F7EDAA5008
+98EEC95308C9EEEE0E08D790934108A8
+C59735
+2026/03/13 19:01:04:062 	IsMessageAvailable:
+2026/03/13 19:01:04:062 	IsMessageAvailable: ret = 1 MsgSize = 461
+2026/03/13 19:01:04:062 	RetrieveMessage:
+2026/03/13 19:01:04:062 	RetrieveMessage: dwRet = 0 MsgType = 8730 MsgSize = 461
+2026/03/13 19:01:04:062 	Raw Message
+1A220080090000005937000000000000
+000801120012001200120D0A0B088203
+12044275627518001200120F0A0D08B9
+F606120553506172611800120E0A0C08
+D1C10612046170C3A818001200120F0A
+0D08DA922512052D4634462D18001200
+120E0A0C08A76912055761636B791800
+120F0A0D08A0BD0912054B6E6F775318
+001200120F0A0D08F9C30B1205424144
+2E531800120012001200120F0A0D08CB
+DF0512054E61636874180012100A0E08
+ABC33E120643E299A54E541800120012
+0F0A0D08C8DD031205424242424E1800
+120F0A0D0885871F1205504952545318
+0012100A0E08E7D93E1206D09A52494E
+4A18001200120F0A0D0896FF01120553
+4C415641180012100A0E0881AB1A1206
+E5B9B3E8A1A11800120F0A0D0899D41F
+120558415254481800120F0A0D08B3E6
+3C120548202B20461800120F0A0D08DF
+B91A120554507273721800120F0A0D08
+D6F10A12056F623432301800120E0A0C
+08AFF1211204443145541800120D0A0B
+08C04C12044E756D6F18001200120D0A
+0B08CFD30312034F2E531800120E0A0C
+08ECCE0912044341574B1800120E0A0C
+08C2BD191204415442501800120F0A0D
+0886B90112054D6F6F6E731800120E0A
+0C08CCE6091204434B53541800
+2026/03/13 19:01:04:062 	IsMessageAvailable:
+2026/03/13 19:01:04:062 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 19:01:04:515 	Send: unMsgType = 8673 length = 19
+2026/03/13 19:01:04:515 
+guild_id: 0
+10: 0x0000000000000038
+
+2026/03/13 19:01:04:515 	Raw Message
+E1210080090000005138000000000000
+000800
+2026/03/13 19:01:05:135 	IsMessageAvailable:
+2026/03/13 19:01:05:135 	IsMessageAvailable: ret = 1 MsgSize = 19
+2026/03/13 19:01:05:135 	RetrieveMessage:
+2026/03/13 19:01:05:135 	RetrieveMessage: dwRet = 0 MsgType = 8674 MsgSize = 19
+2026/03/13 19:01:05:135 
+result: k_eInvalidGuild
+11: 0x0000000000000038
+
+2026/03/13 19:01:05:135 	Raw Message
+E2210080090000005938000000000000
+000805
+2026/03/13 19:01:05:135 	IsMessageAvailable:
+2026/03/13 19:01:05:135 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 19:01:37:836 	Send: unMsgType = 8673 length = 19
+2026/03/13 19:01:37:837 
+guild_id: 0
+10: 0x000000000000003c
+
+2026/03/13 19:01:37:837 	Raw Message
+E121008009000000513C000000000000
+000800
+2026/03/13 19:01:38:628 	IsMessageAvailable:
+2026/03/13 19:01:38:629 	IsMessageAvailable: ret = 1 MsgSize = 19
+2026/03/13 19:01:38:629 	RetrieveMessage:
+2026/03/13 19:01:38:629 	RetrieveMessage: dwRet = 0 MsgType = 8674 MsgSize = 19
+2026/03/13 19:01:38:629 
+result: k_eInvalidGuild
+11: 0x000000000000003c
+
+2026/03/13 19:01:38:629 	Raw Message
+E221008009000000593C000000000000
+000805
+2026/03/13 19:01:38:629 	IsMessageAvailable:
+2026/03/13 19:01:38:629 	IsMessageAvailable: ret = 0 MsgSize = 0
+2026/03/13 19:02:18:086 
+===============end================
